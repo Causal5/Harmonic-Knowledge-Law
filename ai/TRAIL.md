@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-02 — Author terminology dispositions and documentation cleanup
+
+Jordan supplied [A1–A8 dispositions](REVIEW_FOR_JORDAN.md#author-dispositions-and-handoff-recheck-2-december-2026). The handoff now records the later Tulare verdict and procedural adoption, two Tulare references point to the published v0.2, and the AI README distinguishes the dated sync from live authority. Branch documentation only.
+
+**What this means.** The next review can use the author's dispositions without reconstructing them from earlier drafts. No theory, Registry, Charter, or main-branch change was made.
+
 ## 2026-11-25 — Launch Pad soil-domain session closed
 
 Industrial farming and soil-loss claim table on `ai/evolution` only, A → B → C. `Release/` on `main` at `37522fc` remained primary and was not edited. A1–A8 remain undefined. THEORY_MAB arms were not developed. The water-domain table and the R20–R29 scoreboard were not changed.

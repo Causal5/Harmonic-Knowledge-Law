@@ -2,11 +2,32 @@
 
 **TL;DR.** As of 24 November 2026 (America/New_York), `Release/` on `main` is at `56c6ab5`. Jordan has now: published Central Valley worked example v0.2; locked the Bite 5 spatial boundaries (Bite 5 still unscored); adopted the four process aids as a published research procedure; archived experimental `src/` as example-only code; applied selective status banners to the Sahel, AEF, HKL, and buffer drafts; and corrected the mussel-example wording in §B. What remains for him is **§A only** — terms to define, retire, or leave unofficial. No definition is invented here, and this file is not a publication to `main`.
 
-**How to use this.** Work §A. Sections B and C are closed against `main` at `56c6ab5`, with a re-check recorded below. Suggestions that were in §B were suggestions only; he has now edited `main`.
+**Current handoff.** Read the author dispositions and §C recheck first. The 24 November snapshot below is retained for provenance.
 
 ---
 
-## A. Terms only you can define
+## Author dispositions and handoff recheck, 2 December 2026
+
+**TL;DR.** Jordan supplied the A1–A8 dispositions below. These record what to carry forward and what to leave historical. They do not introduce Registry definitions. The original review and its dated status reports are preserved below.
+
+| Item | Disposition |
+| --- | --- |
+| A1. Absorbic Unit (AU) | Retire the historical “ethical joule” conversion as an experiment. AU remains reserved and undefined. Calories can describe metabolic expenditure where relevant; report other costs in their own units and show who bears each cost. Keep expenditure distinct from achieved correction. |
+| A2. HKL-AI Score | Pseudocode artifact. It is not a valid metric; do not use its score, weights, or thresholds. |
+| A3. Systemic Resonance Index (SRI) | Obsolete artifact. Do not use it going forward. |
+| A4. Harmonic Resonance Score (HRS) | Obsolete artifact. Do not use it going forward. |
+| A5. Axis (A) | Likely a historical reference to the irreducible axiom. This reading is tentative; do not promote A to a current symbol. |
+| A6. Variation (Δ) | The historical Δ expressed variation relative to an outmoded Δ-Self formulation. Retire that usage, not Δ notation or current Δ-Self. |
+| A7. Buffer manuscript primitives | Obsolete legacy work. Jordan identifies the first worked example's prefix-homomorphic fields as the correction to the known scalar issue. Do not carry forward the old primitives. |
+| A8. Worksheet labels | Ordinary prefix/naming correction only, not new Registry vocabulary. No exact replacement labels are specified here. |
+
+**Recheck of §C2–C3.** The [Tulare pumping/storage proposal](PROPOSALS/2026-11-24-tulare-pumping-storage/proposal.md) was subsequently [accepted with revisions](LEDGER/verdicts/V-2026-11-24-tulare-pumping-storage.md). The [later housekeeping entry](TRAIL.md#2026-11-24--housekeeping-process-aid-status-lines-and-archive-index-note) records the four sheets' adoption as research procedures, consistent with the [published procedure](https://github.com/Causal5/Harmonic-Knowledge-Law/blob/main/Release/Examples/empirical-review-procedure.md). These are procedural statuses, not Registry terms. The freshwater dictionary proposal remains linked from history; its branch CSV remains a schema. Bite 5 remains unscored.
+
+---
+
+<a id="a-terms-only-you-can-define"></a>
+
+## A. Original terminology review (historical)
 
 Each item is used in the corpus, has no official definition in Registry v0.3.2 or the reconciled papers on `main`, and will not be filled in by an agent. You may define it, retire it, or explicitly leave it unofficial. Do not treat any historical formula below as a proposed official meaning.
 
