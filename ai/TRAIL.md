@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-02 — Draft data qualification standard and runoff pilot
+
+Added a [proposed data qualification standard](NOTES/data-qualification-standard-v0.1.md) and [retrospective runoff storage/recharge pilot](NOTES/runoff-storage-recharge-qualification-pilot.md). The first pass separates source provenance, measurement, coverage, inference, and uncertainty. It does not adopt the procedure or assign a new empirical result.
+
+**What this means.** The next search has a claim-by-claim admission rule. Velu supplies a site interpretation, Randullabad a monitoring precedent, and a tracer study an example of demonstrated connection at its own site.
+
 ## 2026-12-02 — Author terminology dispositions and documentation cleanup
 
 Jordan supplied [A1–A8 dispositions](REVIEW_FOR_JORDAN.md#author-dispositions-and-handoff-recheck-2-december-2026). The handoff now records the later Tulare verdict and procedural adoption, two Tulare references point to the published v0.2, and the AI README distinguishes the dated sync from live authority. Branch documentation only.
