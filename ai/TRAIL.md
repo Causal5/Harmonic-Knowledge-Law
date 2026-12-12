@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: ARM-10 re-score accepted with revisions
+
+ARM-10 [C]. Verdict `accepted-with-revisions` ([V-2026-12-12-scaling-thesis-arm10](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10.md)). Jordan's answer is recorded verbatim in [ai/GLOSSARY.md §F1](GLOSSARY.md) and on ARM-10 in [ai/THEORY_MAB.md](THEORY_MAB.md), which is marked answered by Jordan. F-13 in [ai/FOUNDATIONS_AUDIT.md](FOUNDATIONS_AUDIT.md) stays **indeterminate**, now with a narrowed definition gap plus a data gap. `main` and Layer 0 were not edited.
+
+**What this means.** We now know “local” means the parcels local farmers manage. To test the scaling thesis on new cases, Jordan still needs to say which centralized cases he means and how a new case is classified as centralized before its outcome is known.
+
 ## 2026-12-12 — Adversarial agent: ARM-10 re-score attacked
 
 ARM-10 [B]. The extraction found that the current Sahel worked example names no centralized programme (“centrally specified restoration designs”), while the archived earlier narrative names colonial and successor-state policy and Great Green Wall v1, against transhumance and FMNR. The attack notes that Jordan's definition of centralization is ostensive, so new cases such as the Montreal Protocol cannot be classified in advance; that the TCI v7 §15 note points to information and authority rather than the locus of control; and that the Sahel drift-sign claim is withdrawn. No ruling yet. `main` and Layer 0 were not edited.
