@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: ARM-10 second scoring accepted with revisions
+
+After t36u [C]. Verdict `accepted-with-revisions` ([V-2026-12-12-scaling-thesis-arm10-t36u](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10-t36u.md)). Jordan's t36u words are recorded verbatim beside t35u in [ai/GLOSSARY.md §F1](GLOSSARY.md) and on ARM-10 in [ai/THEORY_MAB.md](THEORY_MAB.md). F-13 in [ai/FOUNDATIONS_AUDIT.md](FOUNDATIONS_AUDIT.md) stays **indeterminate**: definition gap (narrowed), data gap, and scope limit. `main` and Layer 0 were not edited.
+
+**What this means.** The centralized definition now matches the archived cash-crop case, but not the archived Great Green Wall case, and it narrows a general scaling thesis to cash-crop conversion. Jordan needs to say whether that narrowing is intended.
+
 ## 2026-12-12 — Adversarial agent: ARM-10 second scoring attacked
 
 After t36u [B]. The archived Sahel narrative's Occurrence 1, “Cash-Crop Imposition (1900s–1970s),” matches Jordan's centralized definition; the current worked example names no cash crop, and Occurrence 2 (Great Green Wall v1) is centralized but not a cash-crop conversion. Outside published sources were tested in both directions: cotton as a nutrient entry point in West Africa, mixed community-based management outcomes, and FMNR spread combining top-down transfer with local participation. The Montreal Protocol falls outside a cash-crop definition (scope limit). No ruling yet. `main` and Layer 0 were not edited.
