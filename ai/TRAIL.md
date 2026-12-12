@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: foundations audit accepted with revisions
+
+Foundations audit [C]. Verdict `accepted-with-revisions` ([V-2026-12-12-foundations-audit](LEDGER/verdicts/V-2026-12-12-foundations-audit.md)). Table: [`ai/FOUNDATIONS_AUDIT.md`](FOUNDATIONS_AUDIT.md). 13 hold, 1 breaks (F-03, the axiom file's historical premises, already superseded in Release), 6 indeterminate (F-01 and F-20 unfalsifiable-as-stated; F-13 definition gap; F-14, F-17, F-19 data gap). Five THEORY_MAB arms recorded at `wait` (ARM-2026-12-12-08 to -12). All three challenges hit. Layer 0, the Charter, Release text, and `main` were not edited. Note: the B trail entry landed one commit before the attack file because of a local error.
+
+**What this means.** The core axiom holds mainly because of its wording, not because it has been tested. Most of the formal layer is sound but largely restates older work. The parts that could prove HKL wrong — the scaling thesis, the Continuation Filter, and a head-to-head prediction test against established frameworks — are not yet defined or run.
+
 ## 2026-12-12 — Adversarial agent: foundations attacked
 
 Foundations audit [B]. Filed three challenges on the twenty pre-registered claims (`6754b66`): definitional immunity of CI-A₀ and of the claim that HKL cannot break (vacuum decay is the hardest physical edge case; light cones and cosmic horizons are the strongest support); uncredited prior art across Layer 1 (viability theory, resilience, strong sustainability, offsets, conservation reliance, command-and-control pathology, polycentric governance, good-regulator theorem, agency definitions); and internal tensions (the axiom file's premises vs current Release rules, the OIE name vs the entropy rule, and the Continuation Filter body vs the scaling paper). No ruling was made. No theory text was edited. `main` was not edited.

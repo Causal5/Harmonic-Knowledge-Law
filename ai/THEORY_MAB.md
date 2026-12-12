@@ -117,6 +117,50 @@ Rounds 20–24 are pre-registered stress tests of the current Release model. Two
 - **Reward signal.** Round 23 is indeterminate (no independent \(C_{irr}\)). Round 24 further shows that Table 3-1 totals are not a locked \(D_W\). Round 28 searched the locked catalogs (USGS extensometers, DWR/SGMA InSAR, CGPS and benchmarks, the Brandt et al. data-release landing page, and OpenET) and found no qualifying independent series for 5-022.12.
 - **Decision (2026-11-24, reaffirmed 2026-11-25 after Round 28):** `wait`. The Round 28 search did not put an independent series in hand. Do not develop the arm and do not evaluate the conjunction.
 
+## Foundations audit note (2026-12-12)
+
+The [foundations audit](FOUNDATIONS_AUDIT.md) records five arms at `wait`. None is developed. Arms that touch Layer 0 or Jordan's own terms can only be decided by Jordan.
+
+### ARM-2026-12-12-08 — Operational reading of CI-A₀
+
+- **Premise / arm.** State what “reality” and “break” mean in CI-A₀, for example a light-cone / causal-horizon reading, so that some observation (such as a vacuum-decay scenario) could count for or against it.
+- **Expected information value.** High: it turns definitional immunity into a bounded physical claim.
+- **Cost.** Low in text; Layer 0 can only be changed by Jordan.
+- **Risk to Layer 0.** Direct. Only Jordan may amend the Charter.
+- **Falsifiability.** Gained if adopted.
+- **Decision (2026-12-12):** `wait` — Jordan decision.
+
+### ARM-2026-12-12-09 — Closure residual in the AEF balance
+
+- **Premise / arm.** Require each application of the AEF burden balance to report the closure residual between independently measured terms, so the balance is not true by construction.
+- **Expected information value.** Moderate to high for every field application.
+- **Cost.** Low (additive procedure).
+- **Risk to Layer 0.** None.
+- **Decision (2026-12-12):** `wait`.
+
+### ARM-2026-12-12-10 — Pre-declared classification rule for the scaling thesis
+
+- **Premise / arm.** Define “centralization” and “adequate local resolution” before outcomes, then classify named cases (for example the Montreal Protocol) and test the strong thesis.
+- **Expected information value.** High; this is the most falsifiable thesis in the corpus.
+- **Cost.** Moderate.
+- **Risk to Layer 0.** Low; the paper already calls the universal version falsifiable.
+- **Decision (2026-12-12):** `wait`.
+
+### ARM-2026-12-12-11 — Incremental predictive value over established frameworks
+
+- **Premise / arm.** Run the test the 30 October record names: does HKL predict or explain outcomes better than extinction debt, resilience / viability theory, conservation reliance, and the other prior art in the foundations audit, on a pre-registered case?
+- **Expected information value.** Highest; it is the test of whether HKL adds beyond restating.
+- **Cost.** High.
+- **Risk to Layer 0.** None; it tests Layer 1 applications.
+- **Decision (2026-12-12):** `wait`.
+
+### ARM-2026-12-12-12 — The word “entropy” in OIE
+
+- **Premise / arm.** Resolve the tension between the label “Observer-Induced Entropy” and the rule restricting entropy notation to thermodynamic entropy (keep with a note, or relabel).
+- **Cost.** Low; terminology decision.
+- **Risk to Layer 0.** None; Layer 1 naming, Jordan only.
+- **Decision (2026-12-12):** `wait` — Jordan decision.
+
 ## What this file does not do
 
 - It does not change Layer 0 or rewrite v0.3.1.

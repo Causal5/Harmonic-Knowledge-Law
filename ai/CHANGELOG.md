@@ -10,6 +10,17 @@ publication to `main` and is not scientific validation.
 
 
 
+## Foundations audit (2026-12-12)
+
+Adversarial A → B → C audit on `ai/evolution` only, at Jordan's direction (t33u), replacing the soil plot-type session, which was paused before any commit. Sources: `Release/` on `main` at `37522fc` and the locked Layer 0 quote. Layer 0, the Charter, Release text, and `main` were not edited. A1–A8 remain undefined.
+
+- **Scorecard ([`ai/FOUNDATIONS_AUDIT.md`](FOUNDATIONS_AUDIT.md)).** 20 claims: 13 hold, 1 breaks, 6 indeterminate.
+- **CI-A₀.** Indeterminate, unfalsifiable as stated. Strongest support: light cones and cosmic event horizons. Hardest edge case: vacuum metastability.
+- **Axiom-file premises.** Break (least-action deviation by cognition; OIE as an entropy-rate power law labeled exponential), already superseded in Release.
+- **Layer 1.** Mathematically sound; largely restates viability theory, resilience, strong sustainability, offsets, conservation reliance, command-and-control pathology, the good-regulator theorem, and polycentric governance.
+- **Testable theses.** Scaling (definition gap; Montreal Protocol counter-case) and Continuation Filter (data gap; Sandberg–Drexler–Ord) are indeterminate.
+- **MAB.** ARM-2026-12-12-08 to -12 at `wait`.
+
 ## New domain — industrial farming and soil loss (2026-11-25)
 
 A → B → C on `ai/evolution` only, after Jordan directed a second domain with humus / soil organic matter central, to test whether simple claims travel beyond water. `Release/` on `main` at `37522fc` was not edited. A1–A8 remain undefined. THEORY_MAB arms were not developed. The water-domain table in `ai/CLAIMS.md` and the R20–R29 scoreboard were not changed.
