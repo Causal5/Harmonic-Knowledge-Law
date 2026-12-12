@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Adversarial agent: ARM-10 re-score attacked
+
+ARM-10 [B]. The extraction found that the current Sahel worked example names no centralized programme (“centrally specified restoration designs”), while the archived earlier narrative names colonial and successor-state policy and Great Green Wall v1, against transhumance and FMNR. The attack notes that Jordan's definition of centralization is ostensive, so new cases such as the Montreal Protocol cannot be classified in advance; that the TCI v7 §15 note points to information and authority rather than the locus of control; and that the Sahel drift-sign claim is withdrawn. No ruling yet. `main` and Layer 0 were not edited.
+
+**What this means.** “Local” is now defined as farmer-managed parcels. “Centralization” still needs a rule, or at least Jordan's confirmation of which archived cases he means.
+
 ## 2026-12-12 — Work agent: ARM-10 answered; scaling-thesis re-score opened
 
 ARM-10 [A]. Jordan answered ARM-10 (t35u): “Centralization as for the documentation would be best examples precisely in the Sahel worked example. Local is speaking of micro parcels. In the regards of the African Sahel those micro cells are the land parcels that local farmers manage.” A re-score protocol for the scaling thesis was pre-registered before scoring, with the Montreal Protocol, the TCI v7 §15 scope note, and the withdrawn Sahel drift-sign claim named as challenges. `main` and Layer 0 were not edited.
