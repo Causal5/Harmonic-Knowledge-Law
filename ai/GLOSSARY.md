@@ -219,6 +219,13 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Full definition used for the second scoring (as relayed):** centralization = top-down bureaucratic cash-crop conversion that overrides parcel-level management; local = farmer-managed micro-parcels.
 - **Combined definition after t37u (as relayed):** centralization = large-scale PAE imposed over parcel-level management, with cash-crop conversion and GGW v1 as instances; local = farmer-managed micro-parcels. The Fallacy text on `main` does not contradict this.
 
+### F2. Proxy versus objective, Goodhart framing (t38u)
+
+- **Jordan's words (t38u), verbatim:** “The bottom there is flattening itself. Looking at the proxy versus the locality. Proxies can become invalid smoothing operators as per Goodhart's law. Fiat currency being measured as beneficial against the original objective of the POINT of the great green wall. Which was to stop desertification. So what is the value of observing a cash return? Were the funds paying for further investment in sponsored FMNR?”
+- **Status:** recorded as Jordan's argument. Not an agent definition. Not a Registry amendment.
+- **Link:** archived Fallacy text, `Release/archive/fallacy_of_large_scale_absorbic_effort_revised.md` on `main`, line 108: “Top-down PAE behaves analogously to an invalid smoothing operator.”
+- **Check:** [FOUNDATIONS_AUDIT, t38u update](FOUNDATIONS_AUDIT.md).
+
 ---
 
 ## E. What this file does not do

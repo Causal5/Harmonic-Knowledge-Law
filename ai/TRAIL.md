@@ -13,6 +13,27 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: GGW proxy check accepted with revisions
+- **Agent:** verifier (step C, direct commit to `ai/evolution`)
+- **What:** Accepted the t38u check with revisions. Recorded P-01 (proxy metrics versus stopping desertification) as supported-with-limit, corrected the Mirzabaev figure to the published US$1.2 (US$1.1–4.4), and recorded the Montreal contrast as a candidate rule.
+- **Why:** Jordan asked what a cash return is worth against the GGW's point, stopping desertification, and whether funds paid for sponsored FMNR.
+- **Links:** `ai/LEDGER/verdicts/V-2026-12-12-ggw-proxy-t38u.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/GLOSSARY.md` §F2.
+- **What this means:** A reported dollar return on the GGW is a modeled valuation, not money received and not proof that desertification stopped.
+
+## 2026-12-12 — Adversarial agent: GGW proxy, funding, and Montreal citations checked
+- **Agent:** adversarial (step B, direct commit to `ai/evolution`)
+- **What:** Read Mirzabaev 2021 beyond the abstract (published abstract; preprint methods), traced GGW pledges, disbursement, and FMNR funding, checked evidence in both directions, and verified the Montreal citations.
+- **Why:** To test Jordan's Goodhart argument against the published record.
+- **Links:** `ai/PROPOSALS/2026-12-12-ggw-proxy-t38u/ATTACK.md`.
+- **What this means:** Some GGW-linked funds did support FMNR, but no public breakdown shows how much compared with planting.
+
+## 2026-12-12 — Work agent: GGW proxy check opened after Jordan's t38u
+- **Agent:** work (step A, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t38u words and fixed the questions and ruling criteria before scoring.
+- **Why:** Jordan framed proxies as possible “invalid smoothing operators” under Goodhart's law.
+- **Links:** `ai/PROPOSALS/2026-12-12-ggw-proxy-t38u/PREREG.md`.
+- **What this means:** The check was set up before the evidence was scored.
+
 ## 2026-12-12 — Verifier: ARM-10 third scoring accepted with revisions
 
 After t37u [C]. Verdict `accepted-with-revisions` ([V-2026-12-12-scaling-thesis-arm10-t37u](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10-t37u.md)). Jordan's t37u words are recorded verbatim in [ai/GLOSSARY.md §F1](GLOSSARY.md) and on ARM-10 in [ai/THEORY_MAB.md](THEORY_MAB.md). F-13 in [ai/FOUNDATIONS_AUDIT.md](FOUNDATIONS_AUDIT.md) stays **indeterminate**: definition gap (narrowed) + data gap. GGW v1 is now a centralized instance. `main` and Layer 0 were not edited.
