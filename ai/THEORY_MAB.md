@@ -145,6 +145,8 @@ The [foundations audit](FOUNDATIONS_AUDIT.md) records five arms at `wait`. None 
 - **Cost.** Moderate.
 - **Risk to Layer 0.** Low; the paper already calls the universal version falsifiable.
 - **Decision (2026-12-12):** `wait`.
+- **Answered by Jordan (t35u, 12 December 2026), verbatim:** “Centralization as for the documentation would be best examples precisely in the Sahel worked example. Local is speaking of micro parcels. In the regards of the African Sahel those micro cells are the land parcels that local farmers manage.”
+- **Status after answer:** answered by Jordan; recorded in [ai/GLOSSARY.md §F1](GLOSSARY.md). The re-score ([verdict](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10.md)) leaves the scaling thesis **indeterminate**: “local” is now defined as farmer-managed parcels, but “centralization” is identified only by examples, the current Sahel worked example names no centralized programme, and the Sahel drift-sign claim is withdrawn. Not developed.
 
 ### ARM-2026-12-12-11 — Incremental predictive value over established frameworks
 
