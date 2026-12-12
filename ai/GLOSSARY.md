@@ -232,6 +232,14 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Status:** recorded as Jordan's argument. Not an agent definition. Not a Registry amendment. The OIE entropy wording is under review (ARM-2026-12-12-12).
 - **Check:** [FOUNDATIONS_AUDIT, t39u update](FOUNDATIONS_AUDIT.md).
 
+### F4. Local adaptation, prohibition, and ozone (t40u)
+
+- **Jordan's words (t40u), verbatim:** “That's just requisite variety and good regulation... For the ozone. Who smallpox FITS my approach with SAHEL. a single governing agency cannot simply declare this will be done and it is executed. At least not without allowing agents to adapt to local micro structures to carry it out. This is why I use lyapunov basins. WHO failed the overarchinf centralized approach only to realize they must form to the locality of the micro they wished to innoculate. And history is replete with Prohibitions that cause lucrative black markets to pop up. - the global war on drugs versus Portugal's decriminalization approach. The CFC problem of ozone breakdown wherein one technology released CFC where the chlorine stabilize by bonding with an oxygen molecule or ions whatever in the o3 molecule for 100k molecules of 100 years of activity. We are still within the 100 years of ACTIVE chlorine. So yeah the ban is for a long rubber band before it shows but improvements by that logic. The solution came from a centralized agreement. The problem affects micro locality but the ozone layer is macro scope problem” [sic: “Who” = WHO; “overarchinf” = overarching; “innoculate” = inoculate]
+- **Status:** recorded as Jordan's argument. Not an agent definition. Not a Registry amendment.
+- **Relayed reading:** Q2 answered — centralized = a uniform approach imposed without letting executing agents adapt to local micro-structure (not administration per se). Q1 partly answered.
+- **Lyapunov basins:** Jordan states a link; not defined here.
+- **Check:** [FOUNDATIONS_AUDIT, t40u update](FOUNDATIONS_AUDIT.md).
+
 ---
 
 ## E. What this file does not do
