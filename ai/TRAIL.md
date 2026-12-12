@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Adversarial agent: foundations attacked
+
+Foundations audit [B]. Filed three challenges on the twenty pre-registered claims (`6754b66`): definitional immunity of CI-A₀ and of the claim that HKL cannot break (vacuum decay is the hardest physical edge case; light cones and cosmic horizons are the strongest support); uncredited prior art across Layer 1 (viability theory, resilience, strong sustainability, offsets, conservation reliance, command-and-control pathology, polycentric governance, good-regulator theorem, agency definitions); and internal tensions (the axiom file's premises vs current Release rules, the OIE name vs the entropy rule, and the Continuation Filter body vs the scaling paper). No ruling was made. No theory text was edited. `main` was not edited.
+
+**What this means.** The core holds mostly by definition, not by test. Most of the formal layer is correct but restates older work. The testable parts are the scaling and continuation theses, and their key words are undefined.
+
 ## 2026-12-12 — Work agent: foundations audit opened (soil plot-type session paused)
 
 Jordan redirected the work (t33u): “Go after the foundations of my work and each theories.” The soil plot-type session he had approved (t32u) was paused at his request before any soil commit. Foundations audit [A]: twenty claims (CI-A₀, CI-C₁, the axiom file's premises, PAE, OIE, ACR, the AEF balance, HKL viability and hard constraints, buffer, renewal coverage, corrective dependency, the scaling thesis, the Continuation Filter, Worldline, reachability, Four Pillars, constancy, FRF, and the program-level claim that HKL cannot break) were restated from `Release/` on `main` with pre-registered hold / break / indeterminate criteria. Layer 0 was not edited. `main` was not edited.
