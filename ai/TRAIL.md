@@ -13,6 +13,27 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: cause-resolution candidate rule accepted with revisions
+- **Agent:** verifier (step C, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t39u argument, added candidate arm ARM-2026-12-12-13 at `wait`, re-scored F-13 as indeterminate (definition gap + data gap), and applied the Mirzabaev correction inline to the remaining 1.7–2.9 quotes.
+- **Why:** Jordan said the ozone problem was itself centralized because one technology applied everywhere caused the damage.
+- **Links:** `ai/LEDGER/verdicts/V-2026-12-12-cause-resolution-t39u.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/GLOSSARY.md` §F3, `ai/THEORY_MAB.md`.
+- **What this means:** The ozone case may fit Jordan's thesis if what matters is whether the cause was uniform, but that reading is not decided, and other cases cut both ways.
+
+## 2026-12-12 — Adversarial agent: cause-resolution rule tested
+- **Agent:** adversarial (step B, direct commit to `ai/evolution`)
+- **What:** Checked the candidate rule against the current Fallacy paper, Montreal, GGW v1, Sahel cash crops, and FMNR; found counter-cases in both directions (smallpox eradication; plastic-bag bans and the ivory ban); credited prior art.
+- **Why:** To test Jordan's argument in both directions before scoring.
+- **Links:** `ai/PROPOSALS/2026-12-12-cause-resolution-t39u/ATTACK.md`.
+- **What this means:** Central coordination can succeed across varied local conditions when it keeps local sensing, and uniform fixes can fail when the harm moves to substitutes.
+
+## 2026-12-12 — Work agent: cause-resolution check opened after Jordan's t39u
+- **Agent:** work (step A, direct commit to `ai/evolution`)
+- **What:** Recorded t39u and fixed the candidate rule, cases, counter-case search, and scoring criteria before testing.
+- **Why:** Jordan asked to continue the current task with his ozone argument.
+- **Links:** `ai/PROPOSALS/2026-12-12-cause-resolution-t39u/PREREG.md`.
+- **What this means:** The rule was written down as a candidate before it was tested.
+
 ## 2026-12-12 — Verifier: GGW proxy check accepted with revisions
 - **Agent:** verifier (step C, direct commit to `ai/evolution`)
 - **What:** Accepted the t38u check with revisions. Recorded P-01 (proxy metrics versus stopping desertification) as supported-with-limit, corrected the Mirzabaev figure to the published US$1.2 (US$1.1–4.4), and recorded the Montreal contrast as a candidate rule.

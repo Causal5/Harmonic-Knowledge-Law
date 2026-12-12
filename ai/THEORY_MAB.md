@@ -148,6 +148,7 @@ The [foundations audit](FOUNDATIONS_AUDIT.md) records five arms at `wait`. None 
 - **Answered by Jordan (t35u, 12 December 2026), verbatim:** “Centralization as for the documentation would be best examples precisely in the Sahel worked example. Local is speaking of micro parcels. In the regards of the African Sahel those micro cells are the land parcels that local farmers manage.”
 - **Jordan's centralized half (t36u, 12 December 2026), verbatim:** “The structural bureaucracies that decided to flatten the locality of thensahel with massive cash crops” [sic: “thensahel” = “the Sahel”]
 - **Jordan's answer on the Great Green Wall (t37u, 12 December 2026), verbatim:** “The great green wall is another example of what I address in the Fallacy of large scale PAE.” GGW v1 is a centralized case.
+- **Jordan's argument on ozone (t39u, 12 December 2026), verbatim:** “The ozone problem WAS a centralized problem in the sense that technology and then handling thereof caused the damage. How and why? AM HOT MAKE COLD. one single approach was implemented regardless of locality and micro conditions. The centralized solution was therefore apropos to an invalid  smoothing operator that caused significant OIE (use of entropy here is under review). Continue your current task.” Formalized as a candidate rule only (see ARM-2026-12-12-13). The OIE entropy wording is under review (ARM-2026-12-12-12).
 - **Status after answer:** answered by Jordan; recorded in [ai/GLOSSARY.md §F1](GLOSSARY.md). The re-score ([verdict](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10.md)) leaves the scaling thesis **indeterminate**: “local” is now defined as farmer-managed parcels, but “centralization” is identified only by examples, the current Sahel worked example names no centralized programme, and the Sahel drift-sign claim is withdrawn. Second scoring after t36u ([verdict](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10-t36u.md)): still **indeterminate** — definition gap (narrowed) + data gap, with a scope limit. Third scoring after t37u ([verdict](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10-t37u.md)): still **indeterminate** — definition gap (narrowed) + data gap; GGW v1 now a centralized instance; Montreal Protocol still needs a rule. Not developed.
 
 ### ARM-2026-12-12-11 — Incremental predictive value over established frameworks
@@ -163,6 +164,15 @@ The [foundations audit](FOUNDATIONS_AUDIT.md) records five arms at `wait`. None 
 - **Premise / arm.** Resolve the tension between the label “Observer-Induced Entropy” and the rule restricting entropy notation to thermodynamic entropy (keep with a note, or relabel).
 - **Cost.** Low; terminology decision.
 - **Risk to Layer 0.** None; Layer 1 naming, Jordan only.
+- **Decision (2026-12-12):** `wait` — Jordan decision.
+
+### ARM-2026-12-12-13 — Resolution match between cause and correction (candidate, from Jordan's t39u)
+
+- **Premise / arm.** Candidate rule: the resolution of a correction should match the resolution of the cause. A centralized correction can work against one homogeneous, centrally produced cause (CFCs); it fails or flattens locality when the burden is spread across heterogeneous local conditions (Sahel cash crops, GGW v1). If adopted, this would classify the Montreal Protocol for the scaling thesis.
+- **Current evidence.** Fits the four named cases, which it was built from. Weakened by smallpox eradication and by plastic-bag and ivory bans. Largely restates Ashby requisite variety and institutional fit.
+- **Open question for Jordan.** Does “one single approach was implemented regardless of locality” describe the cause (the technology) or the solution? And is “centralized” about who administers or about uniformity?
+- **Cost.** Moderate; needs a pre-declared classification of new cases.
+- **Risk to Layer 0.** None; Layer 1 classification.
 - **Decision (2026-12-12):** `wait` — Jordan decision.
 
 ## What this file does not do
