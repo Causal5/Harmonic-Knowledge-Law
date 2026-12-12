@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Work agent: ARM-10 amendment after Jordan's t37u
+
+Jordan answered (t37u): “The great green wall is another example of what I address in the Fallacy of large scale PAE.” An amendment records this and pre-registers a third scoring of the scaling thesis under the combined definition: centralization as large-scale PAE imposed over parcel-level management, with cash-crop conversion and GGW v1 as instances. `main` and Layer 0 were not edited.
+
+**What this means.** The Great Green Wall gap from the last round is addressed by Jordan. The next step checks whether the Fallacy text agrees and whether GGW evidence supports the thesis.
+
 ## 2026-12-12 — Verifier: ARM-10 second scoring accepted with revisions
 
 After t36u [C]. Verdict `accepted-with-revisions` ([V-2026-12-12-scaling-thesis-arm10-t36u](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10-t36u.md)). Jordan's t36u words are recorded verbatim beside t35u in [ai/GLOSSARY.md §F1](GLOSSARY.md) and on ARM-10 in [ai/THEORY_MAB.md](THEORY_MAB.md). F-13 in [ai/FOUNDATIONS_AUDIT.md](FOUNDATIONS_AUDIT.md) stays **indeterminate**: definition gap (narrowed), data gap, and scope limit. `main` and Layer 0 were not edited.
