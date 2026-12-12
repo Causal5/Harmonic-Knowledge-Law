@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Work agent: ARM-10 answered; scaling-thesis re-score opened
+
+ARM-10 [A]. Jordan answered ARM-10 (t35u): “Centralization as for the documentation would be best examples precisely in the Sahel worked example. Local is speaking of micro parcels. In the regards of the African Sahel those micro cells are the land parcels that local farmers manage.” A re-score protocol for the scaling thesis was pre-registered before scoring, with the Montreal Protocol, the TCI v7 §15 scope note, and the withdrawn Sahel drift-sign claim named as challenges. `main` and Layer 0 were not edited.
+
+**What this means.** Jordan has said where to look for centralization and what “local” means. Whether that is enough to classify new cases is what the re-score tests.
+
 ## 2026-12-12 — Verifier: foundations audit accepted with revisions
 
 Foundations audit [C]. Verdict `accepted-with-revisions` ([V-2026-12-12-foundations-audit](LEDGER/verdicts/V-2026-12-12-foundations-audit.md)). Table: [`ai/FOUNDATIONS_AUDIT.md`](FOUNDATIONS_AUDIT.md). 13 hold, 1 breaks (F-03, the axiom file's historical premises, already superseded in Release), 6 indeterminate (F-01 and F-20 unfalsifiable-as-stated; F-13 definition gap; F-14, F-17, F-19 data gap). Five THEORY_MAB arms recorded at `wait` (ARM-2026-12-12-08 to -12). All three challenges hit. Layer 0, the Charter, Release text, and `main` were not edited. Note: the B trail entry landed one commit before the attack file because of a local error.
