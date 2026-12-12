@@ -226,6 +226,12 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Link:** archived Fallacy text, `Release/archive/fallacy_of_large_scale_absorbic_effort_revised.md` on `main`, line 108: “Top-down PAE behaves analogously to an invalid smoothing operator.”
 - **Check:** [FOUNDATIONS_AUDIT, t38u update](FOUNDATIONS_AUDIT.md).
 
+### F3. Ozone as a centralized problem (t39u)
+
+- **Jordan's words (t39u), verbatim:** “The ozone problem WAS a centralized problem in the sense that technology and then handling thereof caused the damage. How and why? AM HOT MAKE COLD. one single approach was implemented regardless of locality and micro conditions. The centralized solution was therefore apropos to an invalid  smoothing operator that caused significant OIE (use of entropy here is under review). Continue your current task.”
+- **Status:** recorded as Jordan's argument. Not an agent definition. Not a Registry amendment. The OIE entropy wording is under review (ARM-2026-12-12-12).
+- **Check:** [FOUNDATIONS_AUDIT, t39u update](FOUNDATIONS_AUDIT.md).
+
 ---
 
 ## E. What this file does not do
