@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: ARM-10 third scoring accepted with revisions
+
+After t37u [C]. Verdict `accepted-with-revisions` ([V-2026-12-12-scaling-thesis-arm10-t37u](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10-t37u.md)). Jordan's t37u words are recorded verbatim in [ai/GLOSSARY.md §F1](GLOSSARY.md) and on ARM-10 in [ai/THEORY_MAB.md](THEORY_MAB.md). F-13 in [ai/FOUNDATIONS_AUDIT.md](FOUNDATIONS_AUDIT.md) stays **indeterminate**: definition gap (narrowed) + data gap. GGW v1 is now a centralized instance. `main` and Layer 0 were not edited.
+
+**What this means.** The Great Green Wall is settled as a centralized example. The open questions are whether a global treaty like the Montreal Protocol counts as large-scale PAE, and whether evidence can compare centralized and farmer-managed parcels.
+
 ## 2026-12-12 — Adversarial agent: ARM-10 third scoring attacked
 
 After t37u [B]. Located the Fallacy text on `main`: the current paper `Release/Papers/fallacy-of-large-scale-absorbic-effort.md` and the archived version that uses the phrase “Fallacy of Large-Scale PAE.” Neither contradicts the combined definition; the current paper adds that central administration alone does not establish the mechanism. GGW v1 is now a centralized instance by Jordan's answer. The Montreal Protocol still needs a rule. Published GGW evidence is mixed, and no completed comparison exists. No ruling yet. `main` and Layer 0 were not edited.
