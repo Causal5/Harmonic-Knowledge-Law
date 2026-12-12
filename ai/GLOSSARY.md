@@ -213,9 +213,11 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 
 - **Jordan's words, verbatim:** “Centralization as for the documentation would be best examples precisely in the Sahel worked example. Local is speaking of micro parcels. In the regards of the African Sahel those micro cells are the land parcels that local farmers manage.”
 - **Jordan's words on centralization (t36u), verbatim:** “The structural bureaucracies that decided to flatten the locality of thensahel with massive cash crops” [sic: “thensahel” = “the Sahel”]
+- **Jordan's answer on the Great Green Wall (t37u), verbatim:** “The great green wall is another example of what I address in the Fallacy of large scale PAE.” Recorded as Jordan's answer: the Great Green Wall v1 is a centralized case.
 - **Status:** Jordan's own definition, recorded verbatim. Not an agent definition. Not a Registry amendment. `Release/` on `main` remains authoritative for official terms.
 - **Reading used in the ARM-10 re-score:** “Local” is defined as micro parcels; in the African Sahel, the land parcels that local farmers manage. “Centralization” is identified by pointing to the examples in the Sahel worked example (an ostensive definition). See [EXTRACTION](PROPOSALS/2026-12-12-scaling-thesis-arm10/EXTRACTION.md).
 - **Full definition used for the second scoring (as relayed):** centralization = top-down bureaucratic cash-crop conversion that overrides parcel-level management; local = farmer-managed micro-parcels.
+- **Combined definition after t37u (as relayed):** centralization = large-scale PAE imposed over parcel-level management, with cash-crop conversion and GGW v1 as instances; local = farmer-managed micro-parcels. The Fallacy text on `main` does not contradict this.
 
 ---
 
