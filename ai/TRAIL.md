@@ -13,6 +13,27 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: t40u definition, prohibition test, and ozone chemistry accepted with revisions
+- **Agent:** verifier (step C, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t40u words, his definition of centralized as a uniform approach without local adaptation, and his framing of ozone as requisite variety / good regulation. Re-scored F-13 as indeterminate (data gap; definition gap narrowed). Ruled the prohibition claim supported-with-limit and the Portugal contrast indeterminate. Recorded the ozone chemistry check.
+- **Why:** Jordan answered the open questions on centralization and raised prohibition and black markets.
+- **Links:** `ai/LEDGER/verdicts/V-2026-12-12-prohibition-t40u.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/GLOSSARY.md` §F4, `ai/THEORY_MAB.md`.
+- **What this means:** What counts as centralized now turns on whether the people carrying out a plan can adapt locally. The thesis still lacks a test on cases picked before their outcomes were known.
+
+## 2026-12-12 — Adversarial agent: prohibition, Portugal, Oregon, and ozone chemistry checked
+- **Agent:** adversarial (step B, direct commit to `ai/evolution`)
+- **What:** Checked alcohol Prohibition, Portugal's decriminalization in both directions, Oregon's Measure 110, and the ozone mechanism, lifetimes, and recovery dates.
+- **Why:** To test Jordan's prohibition claim and verify the chemistry given to him in chat.
+- **Links:** `ai/PROPOSALS/2026-12-12-prohibition-t40u/ATTACK.md`.
+- **What this means:** Portugal decriminalized use but not supply, and its results are disputed; the ozone chemistry is mostly as briefed.
+
+## 2026-12-12 — Work agent: prohibition test opened after Jordan's t40u
+- **Agent:** work (step A, direct commit to `ai/evolution`)
+- **What:** Recorded t40u and fixed the tests and criteria before scoring.
+- **Why:** Jordan contrasted the global war on drugs with Portugal's decriminalization.
+- **Links:** `ai/PROPOSALS/2026-12-12-prohibition-t40u/PREREG.md`.
+- **What this means:** The tests were set before the evidence was scored.
+
 ## 2026-12-12 — Verifier: cause-resolution candidate rule accepted with revisions
 - **Agent:** verifier (step C, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t39u argument, added candidate arm ARM-2026-12-12-13 at `wait`, re-scored F-13 as indeterminate (definition gap + data gap), and applied the Mirzabaev correction inline to the remaining 1.7–2.9 quotes.
