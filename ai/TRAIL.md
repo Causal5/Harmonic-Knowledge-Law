@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Adversarial agent: ARM-10 second scoring attacked
+
+After t36u [B]. The archived Sahel narrative's Occurrence 1, “Cash-Crop Imposition (1900s–1970s),” matches Jordan's centralized definition; the current worked example names no cash crop, and Occurrence 2 (Great Green Wall v1) is centralized but not a cash-crop conversion. Outside published sources were tested in both directions: cotton as a nutrient entry point in West Africa, mixed community-based management outcomes, and FMNR spread combining top-down transfer with local participation. The Montreal Protocol falls outside a cash-crop definition (scope limit). No ruling yet. `main` and Layer 0 were not edited.
+
+**What this means.** The centralized definition now has content, but it fits one Sahel case and narrows the thesis to cash-crop conversion.
+
 ## 2026-12-12 — Work agent: ARM-10 amendment after Jordan's t36u
 
 Jordan added the centralized half of the ARM-10 definition (t36u): “The structural bureaucracies that decided to flatten the locality of thensahel with massive cash crops” [sic]. An amendment to the re-score protocol records it verbatim with t35u and fixes the full definition and criteria before a second scoring. `main` and Layer 0 were not edited.
