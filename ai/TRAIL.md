@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Work agent: foundations audit opened (soil plot-type session paused)
+
+Jordan redirected the work (t33u): “Go after the foundations of my work and each theories.” The soil plot-type session he had approved (t32u) was paused at his request before any soil commit. Foundations audit [A]: twenty claims (CI-A₀, CI-C₁, the axiom file's premises, PAE, OIE, ACR, the AEF balance, HKL viability and hard constraints, buffer, renewal coverage, corrective dependency, the scaling thesis, the Continuation Filter, Worldline, reachability, Four Pillars, constancy, FRF, and the program-level claim that HKL cannot break) were restated from `Release/` on `main` with pre-registered hold / break / indeterminate criteria. Layer 0 was not edited. `main` was not edited.
+
+**What this means.** Each foundation now has a written test before anyone argues about it. The next step is an attack at full strength.
+
 ## 2026-12-02 — Draft data qualification standard and runoff pilot
 
 Added a [proposed data qualification standard](NOTES/data-qualification-standard-v0.1.md) and [retrospective runoff storage/recharge pilot](NOTES/runoff-storage-recharge-qualification-pilot.md). The first pass separates source provenance, measurement, coverage, inference, and uncertainty. It does not adopt the procedure or assign a new empirical result.
