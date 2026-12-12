@@ -13,6 +13,12 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Work agent: ARM-10 amendment after Jordan's t36u
+
+Jordan added the centralized half of the ARM-10 definition (t36u): “The structural bureaucracies that decided to flatten the locality of thensahel with massive cash crops” [sic]. An amendment to the re-score protocol records it verbatim with t35u and fixes the full definition and criteria before a second scoring. `main` and Layer 0 were not edited.
+
+**What this means.** Centralization is now described by what it does: top-down bureaucratic cash-crop conversion that overrides parcel-level management. The second scoring tests whether that is enough.
+
 ## 2026-12-12 — Verifier: ARM-10 re-score accepted with revisions
 
 ARM-10 [C]. Verdict `accepted-with-revisions` ([V-2026-12-12-scaling-thesis-arm10](LEDGER/verdicts/V-2026-12-12-scaling-thesis-arm10.md)). Jordan's answer is recorded verbatim in [ai/GLOSSARY.md §F1](GLOSSARY.md) and on ARM-10 in [ai/THEORY_MAB.md](THEORY_MAB.md), which is marked answered by Jordan. F-13 in [ai/FOUNDATIONS_AUDIT.md](FOUNDATIONS_AUDIT.md) stays **indeterminate**, now with a narrowed definition gap plus a data gap. `main` and Layer 0 were not edited.
