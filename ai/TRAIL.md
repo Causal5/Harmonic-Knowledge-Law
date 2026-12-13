@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Proposal: Shelterbelt reference for the Great Green Wall section of the Sahel worked example (t52u)
+- **Agent:** proposal (direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t52u words verbatim. Checked `main` read-only: no Shelterbelt, Prairie States Forestry Project or Great Plains reference exists. The current Sahel worked example has no Great Green Wall section; the earlier text in `Release/archive/sahel_worked_example.md` has it as section 4 (lines 75–99). Wrote a proposed reference paragraph and a patch that inserts it after line 81 of the archived file. `Release/` was not edited.
+- **Why:** Jordan said the Shelterbelt should be a reference in the Great Green Wall section, or in an addendum.
+- **Links:** `ai/PROPOSALS/2026-12-12-shelterbelt-ggw-t52u/ADDENDUM.md`, `ai/PROPOSALS/2026-12-12-shelterbelt-ggw-t52u/sahel-archive-shelterbelt.patch`.
+- **What this means:** A ready-to-apply paragraph compares the US Shelterbelt with Great Green Wall planting and FMNR, without claiming causes. Jordan decides whether and where it goes.
+
+---
+
 ## 2026-12-12 — Correction: Jordan resolves “shelter belt” and “natos”; Shelterbelt management claim checked (t51u)
 - **Agent:** correction (direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t51u words verbatim (GLOSSARY §F10 addendum, t50u verdict). Resolved “green band” as the 1930s Great Plains Shelterbelt and “natos” as “UN”, superseding the earlier “nations'” reading. Checked whether the Shelterbelt's success depended on local farmer management, and checked a chat claim that farmers signed on and trees were tended and fenced.

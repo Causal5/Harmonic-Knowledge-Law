@@ -1,0 +1,39 @@
+# Proposed addendum: Great Plains Shelterbelt reference for the Great Green Wall section of the Sahel worked example (t52u)
+
+**TL;DR.** Jordan asks that the Shelterbelt be a reference in the Great Green Wall section of the Sahel worked example, or in an addendum. No Shelterbelt, Prairie States Forestry Project or Great Plains reference exists anywhere on `main`. The current Sahel worked example (`Release/Examples/sahel_worked_example.md`, 109 lines) has no Great Green Wall section; it points to the earlier text, `Release/archive/sahel_worked_example.md`, whose section 4 (lines 75–99) is the Great Green Wall section. This file proposes a neutral reference paragraph to drop into that section, and a patch that inserts it. Nothing in `Release/` is edited here; `Release/` on `main` is primary, and only Jordan decides whether to apply this.
+
+## Jordan's words (t52u, 12 December 2026), verbatim
+
+> “The shelterbelt should be a reference in the great green wall section of the Sahel worked example. Or it may be in an addendum”
+
+## What exists on `main` (`37522fc`), read-only
+
+| File | Lines | Great Green Wall content |
+|---|---|---|
+| `Release/Examples/sahel_worked_example.md` (current) | 109 | No heading named Great Green Wall. Line 16: “poor alignment between centrally specified restoration designs and heterogeneous local conditions.” Line 51: table row “Centrally specified restoration”. Line 24 links to the earlier text in the archive. |
+| `Release/archive/sahel_worked_example.md` (earlier text) | 180 | Line 13 mentions the pivot “Great Green Wall v1 → Farmer-Managed Natural Regeneration”. **Section 4, “Occurrence 2: Great Green Wall v1 (2007–~2015)”, lines 75–99**; 4.1 Historical Account lines 77–81; 4.2 lines 83–85; 4.3 lines 87–91; 4.4 lines 93–97. |
+| `Release/Examples/sahel-logistic-addendum-section9-draft.md` | 231 | Line 175 refers to “The architectural pivot (GGW v1 → FMNR)”. No section of its own on the Great Green Wall. |
+
+Search of all of `main` for “shelterbelt”, “shelter belt”, “prairie states” and “great plains”: **no hits**. So no existing reference needs correcting.
+
+## Insertion point
+
+- **Primary proposal:** `Release/archive/sahel_worked_example.md`, section 4.1, **after line 81** (the FMNR paragraph) and its following blank line 82, **before the heading “## 4.2 Failure Character: Good Regulator Collapse” (line 83)**. This keeps the historical account together and adds the reference before the interpretation sections.
+- **Alternative, if Jordan prefers the current worked example:** `Release/Examples/sahel_worked_example.md`, section 3, after the table row “Centrally specified restoration” (line 51), as a short pointer sentence to this addendum. Not drafted as a patch.
+- **Alternative, as a separate addendum:** keep this file as the addendum and link it from either place. Jordan allowed “or it may be in an addendum.”
+
+## Proposed paragraph (to insert)
+
+**Reference: the Great Plains Shelterbelt (Prairie States Forestry Project, United States, 1935–1942).** Between 1935 and 1942 the project planted 30,233 shelterbelts containing 220 million trees in a zone about 100 miles wide and 1,150 miles long across the Great Plains (Li 2021, citing Droze 1977). Li reports that the U.S. Forest Service “achieved a tree survival rate as high as 73%, with more than half of the trees rated good or excellent, while less than 5% had disappeared by 1954.” The project “worked under cooperative agreements with landowners”: landowners prepared their land for planting “in return for a shelterbelt, fences, and rodent control,” and the agreements set “rules for landowners to preserve the planted area” (Li 2021). Care was shared. In 1936 the Forest Service planted the trees and maintained them “by such necessary care as cultivation, to June 30,” and relief labour planted and cultivated early belts; under later agreements farmers took on cultivation, fencing material and rodent and insect control (Forest Service 1936; Kansas State thesis, both read as search extracts). A Kansas thesis quotes an unnamed source that “adequate cultivation was the most important single factor in determining success or failure of tree planting in the Plains.” Upkeep fell in wartime: in 1944 “only 56 percent of the more recently established belts (…) received adequate cultivation” (Utrecht University thesis, search extract). The zone itself was placed with local conditions in mind: “It was thus deemed necessary to adapt the planting of trees to specific local conditions” (Li 2021, citing USFS 1935). Counterpoints: Li finds that higher shelterbelt coverage was associated with a shift from cropland to pasture and lower crop revenue in the 1950s and 1960s, partly because belts obstructed later sprinkler irrigation, and that belts were later removed to free land for crops or irrigation; average removal in 16 counties to 1974 was about 9%.
+
+Set beside the Great Green Wall, the Shelterbelt is a planted-tree programme with high reported survival, run through agreements with landowners and with continuing care. In the Sahel, by contrast, branch evidence reports planting survival of about 10–40% (FMNR policy brief) and about 20% for Niger plantings (Frontiers in Forests and Global Change 2020, citing Tougiani et al. 2009), while FMNR restored on the order of 5 million hectares. This contrast does not show that planting as such fails, nor that farmer management caused the Shelterbelt result. The cases differ in land tenure (private landowners under cooperative agreements), funding (New Deal and WPA relief funds), species, climate, and who did the work. It is a reference point for the question of whether local fit and continuing care, rather than planting versus natural regrowth as such, account for outcomes. The Shelterbelt figures have not been checked against primary project records here.
+
+Sources: Li, T. (2021). Protecting the Breadbasket with Trees? The Effect of the Great Plains Shelterbelt Project on Agriculture. *Land Economics* 97(2). https://doi.org/10.3368/le.97.2.321 · USDA Forest Service, *Report of the Chief of the Forest Service, 1936*. · Kansas State University thesis, *A History of the Shelterbelt Project in Kansas*. · Utrecht University thesis (2020), *Environmental Crisis and Governmentality: Technical and Cultural Rationality During the Prairie States Forestry Project*. · Branch evidence: `ai/PROPOSALS/2026-12-12-ggw-proxy-t38u/ATTACK.md`; `ai/LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md` (t51u addendum).
+
+## Notes on the paragraph
+
+- **Facts used and where they were verified:** t50u ATTACK and verdict, and the t51u correction in `ai/LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md`. Li 2021 full text was read. The Forest Service 1936 report, the Kansas thesis and the Utrecht thesis were read through search extracts or OCR text, and are flagged as such in the paragraph.
+- **Not claimed:** that farmer management caused the 73% survival; that planting as such fails; that the Shelterbelt result transfers to the Sahel.
+- **Caveat on the archived text:** archive line 81 says FMNR restored about 5 million hectares “with measurable groundwater recovery.” The current worked example (line 26) says the earlier text's dates, scale estimates and causal attribution “require source-level verification.” The t48u cycle found the southwest Niger water table rose, partly because land clearing and crusting sent runoff into recharge ponds. The paragraph does not repeat the groundwater wording.
+- **Format:** the archived text uses bold lead-ins and plain prose, with few formal citations. The paragraph follows that, and lists sources at the end.
+- **Patch:** `sahel-archive-shelterbelt.patch` in this folder. It is a unified diff against `Release/archive/sahel_worked_example.md` on `main` at `37522fc`, and applies cleanly with `git apply` or `patch -p1` from the repository root. It was tested on a copy of `main`'s file.
