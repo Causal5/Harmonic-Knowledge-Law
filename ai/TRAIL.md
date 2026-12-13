@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: humus trajectory and Sahel drought amplification ruled supported-with-limit
+- **Agent:** verifier (step C, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t47u words (GLOSSARY §F7, ARM-10). Marked the overlap question answered: the unit follows the OIE that PAE corrects; drought is the trigger. Recorded “predictive PAE in conjunction with nature” as his term. Added claim rows for the humus trajectory and the Sahel drought amplification, both supported-with-limit. Noted corrections to the chat answer.
+- **Why:** Jordan asked about humus on an infinite trajectory and described drought damage amplified by land-use disruption.
+- **Links:** `ai/LEDGER/verdicts/V-2026-12-12-humus-sahel-t47u.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/GLOSSARY.md` §F7, `ai/THEORY_MAB.md`.
+- **What this means:** Humus falls under tilled monocropping but, without erosion, settles at a lower level. Land use made the Sahel drought's effect on the land worse, while the lack of rain itself was mainly ocean-driven. F-13 is unchanged.
+
+---
+
 ## 2026-12-12 — Adversarial agent: humus trajectory, Sahel drought amplification, and chat-answer figures checked
 - **Agent:** adversarial (step B, direct commit to `ai/evolution`)
 - **What:** Checked the humus trajectory with and without erosion, the Sahelian-paradox literature and its counter-evidence, the overlap reading against the Fallacy paper, and each figure in the chat answer given to Jordan.
