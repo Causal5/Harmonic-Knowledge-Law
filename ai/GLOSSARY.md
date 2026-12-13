@@ -271,6 +271,27 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 
 ---
 
+### F8. Humus, deplete, PAE versus OIE, buffer, local restoration (t48u)
+
+- **Jordan's words (t48u), verbatim:** “Mineral fertilizer in tilled monocrop plots in the wheatbelt is a prescription drug treatment for a disease. A dependency increasing our fragile dependency chains leaving the soil, if ever there were a mineral fertilizer embargo, for example, or a price gouge, for example, WILDLY vulnerable at the sustainability level. That study is CRAP because it is pae monotonically freezing OIE.
+
+  Humus is humus from the institutional term humus. Soil organic matter. Deplete means reduced to a homomorphic level of need. We are extracting from soil and must put back into the soil from somewhere else. These are dependency chains and extraordinarily expensive. Industrial fertilizer is imported from Russia is it not?
+
+  The answer to the Sahel question is going to depend on how much BUFFER of ground water was sequestered in the land versus depletion rate and drought duration. Are we then extracting water too? We can influence the buffer - this is why the Paani Foundation's water cup is a study.
+
+  Pae to be pae would be homomorphic in applied varieties relative to the local 'problem' or predictive measure. Pae becomes OIE when we are re-writing local conditions (this is tilled Monocropping for example)
+
+  Is the area desertifying and gets a few but rains? We should dig swales and key lines etc. we should plant trees etc plat species that help capture water and increase biodiversity and create sun shelters to ease local crusitication and soil degredation. Etc.”
+- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment. [sic: “pae” = PAE; “plat species” = plant species; “crusitication” = crustification/crusting; “degredation” = degradation; “key lines” = keylines.]
+- **Humus** = “soil organic matter … the institutional term.” Answers t47u Q1 (humus meaning).
+- **Deplete** = “reduced to a homomorphic level of need.” Recorded verbatim. It has **no operational threshold** yet (what level, measured how, “need” of what). An agent has not supplied one.
+- **PAE versus OIE criterion:** “Pae becomes OIE when we are re-writing local conditions.” Jordan's definition. Checked in the t48u verdict: **analytic with a definition gap** (no independent measure of “re-writing”); read literally it also catches swales, trees and zaï pits; it differs from the Registry's burden-based OIE. A candidate arm is logged at `wait` (ARM-14).
+- **PAE “homomorphic in applied varieties relative to the local ‘problem’ or predictive measure”:** answers the t47u question on predictive PAE as far as his words go; no separate definition of “predictive PAE.”
+- **Sahel question (buffer versus depletion versus duration):** answered in his words. The structure is analytic (TCI v7 §11.3). The numbers are empirical: in Niger the groundwater buffer has risen.
+- **Check:** [verdict](LEDGER/verdicts/V-2026-12-12-dependency-buffer-t48u.md) and [FOUNDATIONS_AUDIT, t48u update](FOUNDATIONS_AUDIT.md).
+
+---
+
 ## E. What this file does not do
 
 - It does not amend Registry v0.3.1 / v0.3.2 or rewrite official papers.
