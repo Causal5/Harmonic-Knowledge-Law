@@ -33,7 +33,7 @@ Temporal decoupling in `Release/` on `main` (`37522fc`):
 
 - His sentence asks how success can be measured without focusing on an objective. That supports reading success as objective-relative. It is consistent with the t38u ruling that proxy metrics (trees planted, hectares, cash return) can diverge from the GGW objective of stopping desertification (**supported-with-limit**, t38u).
 - **Flag.** If the objective is not fixed before outcomes, it can be chosen or restated afterwards so that the result counts as success. His words do not say the objective must be fixed in advance. Whether the GGW objective is “a massive wall of trees” or “stopping desertification” changes the verdict on the same evidence; his “If we simply wanted…” shows he knows the objective matters.
-- His comparison: “FMNR is working far better than natos plant trees attempts.” “natos” is left as written; the likely reading “nations'” is uncertain.
+- His comparison: “FMNR is working far better than natos plant trees attempts.” “natos” is left as written; the likely reading “nations'” is uncertain. **Correction (t51u, 12 December 2026).** Jordan's t51u: “Yeah the shelter belt. Nato = UN in that context.” So “the green band in the us” is the 1930s Great Plains Shelterbelt (Prairie States Forestry Project), and “natos” means “UN”, not “nations'”. The earlier note that read “natos” as likely “nations'” is superseded.
 
 ## 4. Claim a — FMNR versus tree planting for establishing tree cover
 

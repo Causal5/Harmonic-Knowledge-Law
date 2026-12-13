@@ -241,3 +241,10 @@
 
 - **F-13:** unchanged, **indeterminate — data gap** (definition gap narrowed).
 - **Links.** [PREREG](PROPOSALS/2026-12-12-measures-timescale-t50u/PREREG.md) · [ATTACK](PROPOSALS/2026-12-12-measures-timescale-t50u/ATTACK.md) · [verdict](LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md)
+
+## Correction 12 December 2026 (Jordan's t51u)
+
+- **Jordan (t51u), verbatim:** “Yeah the shelter belt. Nato = UN in that context. My compression system often returns naming convention errors when I am responding strictly from memory whilst engaged in everyday life.”
+- **Correction (t51u, 12 December 2026).** Jordan's t51u: “Yeah the shelter belt. Nato = UN in that context.” So “the green band in the us” is the 1930s Great Plains Shelterbelt (Prairie States Forestry Project), and “natos” means “UN”, not “nations'”. The earlier note that read “natos” as likely “nations'” is superseded.
+- **Shelterbelt management claim:** “Shelterbelt planting success depended on local farmer management” — **supported-with-limit**. Cooperative agreements with landowners, landowner-supplied fence material, and cultivation are documented (Li 2021; Forest Service 1936; Kansas thesis). Care was shared with a federally funded agency and relief labour; no causal estimate of the farmer's share. Consistent with, but not proof of, Jordan's view that adapting to local conditions decides outcomes. Limit: US Plains ≠ Sahel (tenure, funding, species differ).
+- **Links.** [t50u verdict, t51u correction](LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md) · [GLOSSARY §F10 addendum](GLOSSARY.md)

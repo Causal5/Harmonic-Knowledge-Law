@@ -318,7 +318,7 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
   3) this is variety and good regulation. We must comprehend what is causing the drop in diversity. And is this a natural phenomenal delay or a side effect. This is why we are cognitive agents.
 
   4) depends on the timescale of the system affected. This is the temporal decoupling work. High volume deep water pumps extract massive volume that takes geological ages to replenish but then land subsidence reduces the overall buffer capacity”
-- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment. [sic: “natos” left as written; likely “nations'”, an uncertain reading.]
+- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment. [sic: “natos” left as written; likely “nations'”, an uncertain reading.] **Correction (t51u, 12 December 2026).** Jordan's t51u: “Yeah the shelter belt. Nato = UN in that context.” So “the green band in the us” is the 1930s Great Plains Shelterbelt (Prairie States Forestry Project), and “natos” means “UN”, not “nations'”. The earlier note that read “natos” as likely “nations'” is superseded.
 - **t49u Q1 (baseline), answered by Jordan, as far as his words go:** historical land records, prior status, or prior use, and “what have WE cost it.” No ranking given.
 - **t49u Q2 (intent versus result), answered by Jordan, as far as his words go:** success is judged against the stated objective. Ties to the t38u GGW proxy ruling.
 - **t49u Q3 (infiltration up, richness down), answered by Jordan:** diagnose the cause of the drop; natural delay or side effect; “variety and good regulation.”
@@ -327,6 +327,13 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Check:** [verdict](LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md) and [FOUNDATIONS_AUDIT, t50u update](FOUNDATIONS_AUDIT.md).
 
 ---
+
+#### F10 addendum (t51u)
+
+- **Jordan's words (t51u), verbatim:** “Yeah the shelter belt. Nato = UN in that context. My compression system often returns naming convention errors when I am responding strictly from memory whilst engaged in everyday life.”
+- **Resolved by Jordan:** “the green band in the us” = the 1930s Great Plains Shelterbelt (Prairie States Forestry Project). “natos” = “UN” in that context, i.e., UN-associated tree-planting efforts (for example the Great Green Wall, UNCCD-backed), not “nations'”.
+- **His explanation:** his “compression system often returns naming convention errors” when responding from memory.
+- **Check:** [t50u verdict, t51u correction](LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md).
 
 ## E. What this file does not do
 
