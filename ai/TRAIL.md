@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Adversarial agent: baseline, objective-relative success, FMNR versus planting, and deep pumping checked (t50u)
+- **Agent:** adversarial (step B, direct commit to `ai/evolution`)
+- **What:** Checked Jordan's baseline answer against shifting-baseline syndrome, flagged that objective-relative success lets the objective be chosen after results unless fixed in advance, compared FMNR and tree planting in the Sahel and checked the US Shelterbelt, and checked deep pumping, fossil aquifers and permanent storage loss from subsidence, with the Niger groundwater rise as a counterpoint.
+- **Why:** Jordan answered the t49u questions on baseline, intent versus result, diversity loss, and timescale.
+- **Links:** `ai/PROPOSALS/2026-12-12-measures-timescale-t50u/ATTACK.md`.
+- **What this means:** His baseline answer helps but does not say how far back to look. FMNR looks better than planting in the Sahel, but the US Shelterbelt trees mostly survived. Deep pumping and permanent storage loss hold for fossil and compacting aquifers, not for the shallow Niger aquifer that rose.
+
+---
+
 ## 2026-12-12 — Pre-registration: baseline, objective, cause of diversity loss, and timescale (t50u)
 - **Agent:** pre-registration (step A, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t50u words verbatim. Fixed in advance how his answers on the baseline, objective-relative success, diagnosing a diversity drop, and the timescale of the affected system are recorded, and how two claims are scored: FMNR versus tree planting (and the US “green band”), and deep pumping and subsidence.
