@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: Jordan's refined PAE→OIE criterion recorded; biodiversity claim ruled (t49u)
+- **Agent:** verifier (step C, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t49u words (GLOSSARY §F9, ARM-14, still `wait`). Marked t48u question 3 answered as far as his words go, with his scope limit that natural deserts are not a target. Appended a t49u addendum to the t48u verdict, updated FOUNDATIONS_AUDIT.
+- **Why:** Jordan answered the t48u catch and said Sapiens are not net positive for biodiversity.
+- **Links:** `ai/LEDGER/verdicts/V-2026-12-12-dependency-buffer-t48u.md`, `ai/GLOSSARY.md` §F9, `ai/THEORY_MAB.md` ARM-14, `ai/FOUNDATIONS_AUDIT.md`.
+- **What this means:** His answer says trees and catchments that reverse degradation are corrective, so the earlier catch no longer applies. The rule still needs a measure and baseline, which he has not given. The claim that Sapiens are not net positive for biodiversity fits IPBES 2019, but “net positive” is not defined. F-13 is unchanged.
+
+---
+
 ## 2026-12-12 — Adversarial agent: refined PAE→OIE criterion and the biodiversity claim checked (t49u)
 - **Agent:** adversarial (step B, direct commit to `ai/evolution`)
 - **What:** Checked whether “beneficial / reverses degradation / increases resilience and variety” can be measured without circularity, whether the refined criterion collides with the Registry, the Fallacy paper or TCI v7, and whether “Sapiens are not net positive for biodiversity” holds against IPBES 2019, with Living Planet Index caveats.
