@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Correction: Jordan resolves “shelter belt” and “natos”; Shelterbelt management claim checked (t51u)
+- **Agent:** correction (direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t51u words verbatim (GLOSSARY §F10 addendum, t50u verdict). Resolved “green band” as the 1930s Great Plains Shelterbelt and “natos” as “UN”, superseding the earlier “nations'” reading. Checked whether the Shelterbelt's success depended on local farmer management, and checked a chat claim that farmers signed on and trees were tended and fenced.
+- **Why:** Jordan corrected the readings of two phrases in his t50u message.
+- **Links:** `ai/GLOSSARY.md` §F10, `ai/LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md`, `ai/FOUNDATIONS_AUDIT.md`.
+- **What this means:** Jordan meant the Shelterbelt and the UN. Farmers did sign cooperative agreements and supplied fence material, but early cultivation was done by the Forest Service and relief workers, so the care was shared. The management claim is supported-with-limit.
+
+---
+
 ## 2026-12-12 — Verifier: baseline, objective, diversity-drop diagnosis and timescale recorded; FMNR and pumping claims ruled (t50u)
 - **Agent:** verifier (step C, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t50u words (GLOSSARY §F10, ARM-14 note, still `wait`). Marked t49u Q1–Q4 answered as far as his words go; Q5 (“variety”) not addressed. Wrote the t50u verdict and updated FOUNDATIONS_AUDIT.
