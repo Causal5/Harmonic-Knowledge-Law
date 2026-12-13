@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Adversarial agent: fertilizer imports, Sri Lanka, Broadbalk, Sahel groundwater, Water Cup, swales and trees checked (t48u)
+- **Agent:** adversarial (step B, direct commit to `ai/evolution`)
+- **What:** Checked, with opened sources, who supplies fertilizer to named wheatbelts, what the Sri Lanka 2021 ban did, what Broadbalk can and cannot show about dependency, whether the Sahel groundwater buffer is being drawn down, what independent evidence exists for the Water Cup, and the evidence tier for each of zaï, half-moons, stone bunds, FMNR, trees, contour trenches/swales, keylines and shading. Read TCI v7 §15 in full and tested consistency.
+- **Why:** Jordan said fertilizer dependence leaves wheatbelts wildly vulnerable and that the Sahel outcome depends on groundwater buffer versus depletion and drought duration.
+- **Links:** `ai/PROPOSALS/2026-12-12-dependency-buffer-t48u/ATTACK.md`.
+- **What this means:** Fertilizer supply is concentrated and prices did spike, but Russia supplied only about 4% of Australia's fertilizer imports and none of its urea; the exposure runs through world price and Gulf shipping. In Niger the groundwater has been rising, not draining. Zaï, half-moons and stone bunds have the strongest evidence; keylines and shading have little. Broadbalk shows yield depends on input, and says nothing about supply.
+
+---
+
 ## 2026-12-12 — Pre-registration: fertilizer dependence, Sahel groundwater buffer, Water Cup, swales and trees, and the PAE→OIE criterion (t48u)
 - **Agent:** pre-registration (step A, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t48u words verbatim. Fixed, before any ruling, how five claims and two checks will be scored: fertilizer dependence (split into fragility, Russia as source, Sri Lanka 2021, energy), the Broadbalk framing, the Sahel groundwater buffer, the Paani Water Cup, and swales/keylines/trees/shade, each technique separately. Added a circularity check on “PAE becomes OIE when re-writing local conditions” and a consistency check against TCI v7 §15. Logged an error in the t47u record: the wrong file was opened for §15.
