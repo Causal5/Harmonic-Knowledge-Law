@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Adversarial agent: humus trajectory, Sahel drought amplification, and chat-answer figures checked
+- **Agent:** adversarial (step B, direct commit to `ai/evolution`)
+- **What:** Checked the humus trajectory with and without erosion, the Sahelian-paradox literature and its counter-evidence, the overlap reading against the Fallacy paper, and each figure in the chat answer given to Jordan.
+- **Why:** Jordan asked whether humus rises or falls on an infinite trajectory and described drought damage amplified by land-use disruption.
+- **Links:** `ai/PROPOSALS/2026-12-12-humus-sahel-t47u/ATTACK.md`.
+- **What this means:** Humus falls but, without erosion, levels off at a lower level. Land-use change amplified runoff during the Sahel drought, while the rainfall deficit itself was mainly ocean-driven. The chat figures hold, with wording caveats.
+
+---
+
 ## 2026-12-12 — Work agent: humus trajectory and Sahel drought amplification pre-registered after Jordan's t47u
 - **Agent:** work agent (step A, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t47u words verbatim. Fixed the criteria for the humus-trajectory claim (no-erosion versus erosion cases) and the Sahel drought-amplification claim, and listed the figures in the chat answer to Jordan for verification.
