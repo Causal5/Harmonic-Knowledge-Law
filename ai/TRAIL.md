@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Work agent: humus trajectory and Sahel drought amplification pre-registered after Jordan's t47u
+- **Agent:** work agent (step A, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t47u words verbatim. Fixed the criteria for the humus-trajectory claim (no-erosion versus erosion cases) and the Sahel drought-amplification claim, and listed the figures in the chat answer to Jordan for verification.
+- **Why:** Jordan asked whether humus rises or falls on an infinite trajectory and described drought damage amplified by land-use disruption.
+- **Links:** `ai/PROPOSALS/2026-12-12-humus-sahel-t47u/PREREG.md`.
+- **What this means:** The tests and the fact-check are set up before scoring.
+
+---
+
 ## 2026-12-12 — Verifier: smallest unit answered by Jordan; monocropping ruled supported-with-limit
 - **Agent:** verifier (step C, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t46u words (GLOSSARY §F6, ARM-10, ARM-08 gravity sentence). Marked question 6 answered: the unit is set by the disruption's footprint, not the outcome. Left question 4 open. Ruled the candidate pre-declaration rule indeterminate where disruptions overlap, and the monocropping claim supported-with-limit for “not sustainable without significant external inputs” and breaking for “not sustainable at all.” F-13 unchanged.
