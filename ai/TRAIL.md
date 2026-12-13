@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Pre-registration: refined PAE→OIE criterion and the biodiversity claim (t49u)
+- **Agent:** pre-registration (step A, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t49u words verbatim. Fixed in advance how his answer on swales, trees and catchments is recorded, how the refined criterion is checked for circularity and collisions with Release definitions, and how “Sapiens are not net positive for biodiversity” is scored.
+- **Why:** Jordan answered the t48u catch that a literal reading of his PAE→OIE criterion would also make swales, trees and zaï pits OIE.
+- **Links:** `ai/PROPOSALS/2026-12-12-pae-oie-criterion-t49u/PREREG.md`.
+- **What this means:** Scoring rules are fixed before the checks. His definitions are used as given; no measure is supplied for him.
+
+---
+
 ## 2026-12-12 — Verifier: fertilizer dependence, Sahel groundwater buffer, Water Cup, swales and trees ruled; PAE→OIE criterion logged (t48u)
 - **Agent:** verifier (step C, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t48u words (GLOSSARY §F8, ARM-10). Marked answered: humus = soil organic matter; “deplete” = “reduced to a homomorphic level of need” (flagged: no operational threshold); his PAE→OIE criterion logged as ARM-14 at `wait`. Ruled each claim, added the audit update, and corrected the t47u notes that said TCI v7 §15 could not be re-read (wrong file; §15 now read in full and consistent on external stress).
