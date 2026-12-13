@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Work agent: CI-A₀ re-test pre-registered after Jordan's t44u
+- **Agent:** work agent (step A, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t44u definitions (local, reality, break) verbatim. Fixed before testing: what would make “No constituent can break reality” analytic or falsifiable, five edge cases, the prior art to credit, and the outcome classes. Flagged, without substituting, the question whether “homomorphic” means “homogeneous.”
+- **Why:** Jordan defined the terms that made CI-A₀ indeterminate; the axiom is re-tested under his words. Layer 0 is not edited.
+- **Links:** `ai/PROPOSALS/2026-12-12-ci-a0-t44u/PREREG.md`.
+- **What this means:** The test is set up so the axiom can be judged either way. One open question is for Jordan: “homomorphic” (structure-preserving) and “homogeneous” (uniform) are different words, and the record keeps the one he wrote.
+
+---
+
 ## 2026-12-12 — Verifier: t40u definition, prohibition test, and ozone chemistry accepted with revisions
 - **Agent:** verifier (step C, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t40u words, his definition of centralized as a uniform approach without local adaptation, and his framing of ozone as requisite variety / good regulation. Re-scored F-13 as indeterminate (data gap; definition gap narrowed). Ruled the prohibition claim supported-with-limit and the Portugal contrast indeterminate. Recorded the ozone chemistry check.
