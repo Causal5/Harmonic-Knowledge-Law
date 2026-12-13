@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Adversarial agent: CI-A₀ tested under Jordan's definitions; “micro comprises macro” checked
+- **Agent:** adversarial (step B, direct commit to `ai/evolution`)
+- **What:** Tested “No constituent can break reality” under Jordan's t44u definitions: it is analytic (true by definition), with “continuity” left undefined. Examined vacuum decay, black holes and information loss, chronology protection, “laws versus effective conditions,” “larger than A,” and “cannot deny the rules.” Credited Bacon, Spinoza, causal closure, Lange, Lakatos, Conant & Ashby, and Ashby. Flagged Russell/Tarski/Gödel as a misleading analogy. Checked “micro comprises macro” and found it needs stated conditions.
+- **Why:** Jordan asked whether the axiom is now testable or analytic and whether local homomorphic efforts add up to a global regulator.
+- **Links:** `ai/PROPOSALS/2026-12-12-ci-a0-t44u/ATTACK.md`.
+- **What this means:** The axiom can no longer be wrong by observation, which suits an axiom but means it does no testing work itself. The testable claims are elsewhere. Vacuum decay would not break it, because it changes the state of reality, not the laws, but that is cold comfort if the claim was meant to guarantee safety.
+
+---
+
 ## 2026-12-12 — Work agent: t45u recorded; “micro comprises macro” check pre-registered
 - **Agent:** work agent (step A addendum, direct commit to `ai/evolution`)
 - **What:** Added Jordan's t45u answer to the pre-registration: “homomorphic” means a structure-preserving map, not “homogeneous.” Fixed, before scoring, how the claim “micro comprises macro” (local homomorphic maps forming a valid global regulator) will be classified, and listed the prior art to credit (Conant & Ashby 1970; Ashby's requisite variety).
