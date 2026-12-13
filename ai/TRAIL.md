@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: baseline, objective, diversity-drop diagnosis and timescale recorded; FMNR and pumping claims ruled (t50u)
+- **Agent:** verifier (step C, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t50u words (GLOSSARY §F10, ARM-14 note, still `wait`). Marked t49u Q1–Q4 answered as far as his words go; Q5 (“variety”) not addressed. Wrote the t50u verdict and updated FOUNDATIONS_AUDIT.
+- **Why:** Jordan answered the t49u questions on baseline, intent versus result, diversity loss, and timescale.
+- **Links:** `ai/LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md`, `ai/GLOSSARY.md` §F10, `ai/THEORY_MAB.md` ARM-14, `ai/FOUNDATIONS_AUDIT.md`.
+- **What this means:** His answers give a baseline, an objective, a cause check and a timescale, but not yet a ranking, a fixed objective, or a meaning for “variety.” FMNR looks better than tree planting in the Sahel, with the US Shelterbelt as a counterpoint. Deep pumping and permanent storage loss hold for fossil and compacting aquifers, not for the shallow Niger aquifer. F-13 is unchanged.
+
+---
+
 ## 2026-12-12 — Adversarial agent: baseline, objective-relative success, FMNR versus planting, and deep pumping checked (t50u)
 - **Agent:** adversarial (step B, direct commit to `ai/evolution`)
 - **What:** Checked Jordan's baseline answer against shifting-baseline syndrome, flagged that objective-relative success lets the objective be chosen after results unless fixed in advance, compared FMNR and tree planting in the Sahel and checked the US Shelterbelt, and checked deep pumping, fossil aquifers and permanent storage loss from subsidence, with the Niger groundwater rise as a counterpoint.
