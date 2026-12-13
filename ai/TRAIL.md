@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Pre-registration: fertilizer dependence, Sahel groundwater buffer, Water Cup, swales and trees, and the PAE→OIE criterion (t48u)
+- **Agent:** pre-registration (step A, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t48u words verbatim. Fixed, before any ruling, how five claims and two checks will be scored: fertilizer dependence (split into fragility, Russia as source, Sri Lanka 2021, energy), the Broadbalk framing, the Sahel groundwater buffer, the Paani Water Cup, and swales/keylines/trees/shade, each technique separately. Added a circularity check on “PAE becomes OIE when re-writing local conditions” and a consistency check against TCI v7 §15. Logged an error in the t47u record: the wrong file was opened for §15.
+- **Why:** Jordan said fertilizer dependence leaves wheatbelts vulnerable, that the Sahel outcome depends on groundwater buffer versus depletion and drought duration, and asked whether fertilizer is imported from Russia.
+- **Links:** `ai/PROPOSALS/2026-12-12-dependency-buffer-t48u/PREREG.md`.
+- **What this means:** Scoring rules are fixed before the answers. “Is fertilizer imported from Russia?” will be answered by importer and by nutrient, not in one sentence for the world.
+
+---
+
 ## 2026-12-12 — Verifier: humus trajectory and Sahel drought amplification ruled supported-with-limit
 - **Agent:** verifier (step C, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t47u words (GLOSSARY §F7, ARM-10). Marked the overlap question answered: the unit follows the OIE that PAE corrects; drought is the trigger. Recorded “predictive PAE in conjunction with nature” as his term. Added claim rows for the humus trajectory and the Sahel drought amplification, both supported-with-limit. Noted corrections to the chat answer.
