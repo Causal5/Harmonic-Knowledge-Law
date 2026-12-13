@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: smallest unit answered by Jordan; monocropping ruled supported-with-limit
+- **Agent:** verifier (step C, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t46u words (GLOSSARY §F6, ARM-10, ARM-08 gravity sentence). Marked question 6 answered: the unit is set by the disruption's footprint, not the outcome. Left question 4 open. Ruled the candidate pre-declaration rule indeterminate where disruptions overlap, and the monocropping claim supported-with-limit for “not sustainable without significant external inputs” and breaking for “not sustainable at all.” F-13 unchanged.
+- **Why:** Jordan answered how the unit is fixed and added a monocropping claim.
+- **Links:** `ai/LEDGER/verdicts/V-2026-12-12-smallest-unit-t46u.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/GLOSSARY.md` §F6, `ai/THEORY_MAB.md`.
+- **What this means:** The unit now comes from the problem, so it cannot be read off the result. Where several disruptions overlap, which footprint counts is still Jordan's call. Monocropping can keep yields up, but with inputs.
+
+---
+
 ## 2026-12-12 — Adversarial agent: pre-declaration rule and monocropping claim tested
 - **Agent:** adversarial (step B, direct commit to `ai/evolution`)
 - **What:** Applied the candidate rule (disruption, footprint, smallest unit) to the Sahel, the mussels, and monocropping. Listed where overlapping disruptions leave the footprint ambiguous. Credited Levin 1992 and Cash et al. 2006. Scored the monocropping claim in both directions using CLAIMS_SOIL and newer papers, including Broadbalk.
