@@ -226,3 +226,18 @@
 
 - **F-13:** unchanged, **indeterminate — data gap** (definition gap narrowed).
 - **Links.** [PREREG](PROPOSALS/2026-12-12-pae-oie-criterion-t49u/PREREG.md) · [ATTACK](PROPOSALS/2026-12-12-pae-oie-criterion-t49u/ATTACK.md)
+
+## Update 12 December 2026 — baseline, objective, cause of diversity loss, and timescale (Jordan's t50u)
+
+**TL;DR.** Jordan names historical land records, prior status or prior use as the baseline, judges success against an objective, asks for the cause of a diversity drop, and sets the timescale by the affected system. FMNR versus planting is supported-with-limit; deep pumping and permanent storage loss are supported-with-limit with a scope limit.
+
+- **Jordan (t50u), verbatim:** “1) historical land records, prior status, or what we have utilized the land for. And what have WE cost it? 2) well let's see. How can we measure success of a goal such as the great green wall if we do not focus on an objective. If we simply wanted a massive wall of trees (or the green band in the us) then FMNR is working far better than natos plant trees attempts. 3) this is variety and good regulation. We must comprehend what is causing the drop in diversity. And is this a natural phenomenal delay or a side effect. This is why we are cognitive agents. 4) depends on the timescale of the system affected. This is the temporal decoupling work. High volume deep water pumps extract massive volume that takes geological ages to replenish but then land subsidence reduces the overall buffer capacity” [sic: “natos” left as written; likely “nations'”, an uncertain reading.] Recorded in [GLOSSARY §F10](GLOSSARY.md); ARM-14 stays `wait`.
+
+| Claim | Strongest support | Strongest challenge | Prior art | Ruling | Link |
+|---|---|---|---|---|---|
+| SB. Baseline = historical land records, prior status, prior use. | Points further back than the current state. | Shifting baseline (Pauly 1995, [10.1016/S0169-5347(00)89171-5](https://doi.org/10.1016/S0169-5347(00)89171-5)); sources unranked; record gaps not checked. | Pauly 1995 | recorded; **definition gap** | [ATTACK](PROPOSALS/2026-12-12-measures-timescale-t50u/ATTACK.md) |
+| a. FMNR outperforms tree planting for establishing tree cover in the Sahel. | Planting survival about 20% in Niger; FMNR about 5–6 M ha (Frontiers 2020); FMNR 90–100% survival (advocacy page). | No controlled comparison; planting survival depends on management; US Shelterbelt survival 73% (Li 2021). | Turner, Davis & Yeh 2023; Zhu et al. 2025 | **supported-with-limit** | [verdict](LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md) |
+| b. Deep pumping extracts groundwater on geological timescales; subsidence permanently reduces storage. | Nubian aquifer non-renewable (USGS); <6% of uppermost groundwater modern (Gleeson 2016); permanent loss about 5–9% of groundwater used (Smith et al. 2017). | Southwest Niger water table rose (t48u); compaction applies to susceptible aquifer systems. | Galloway & Burbey 2011; USGS 2018 | **supported-with-limit**; **scope limit** | [ATTACK §5](PROPOSALS/2026-12-12-measures-timescale-t50u/ATTACK.md) |
+
+- **F-13:** unchanged, **indeterminate — data gap** (definition gap narrowed).
+- **Links.** [PREREG](PROPOSALS/2026-12-12-measures-timescale-t50u/PREREG.md) · [ATTACK](PROPOSALS/2026-12-12-measures-timescale-t50u/ATTACK.md) · [verdict](LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md)

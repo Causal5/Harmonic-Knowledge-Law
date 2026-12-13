@@ -309,6 +309,25 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 
 ---
 
+### F10. Baseline, objective, cause of diversity loss, timescale (t50u)
+
+- **Jordan's words (t50u), verbatim:** “1) historical land records, prior status, or what we have utilized the land for. And what have WE cost it?
+
+  2) well let's see. How can we measure success of a goal such as the great green wall if we do not focus on an objective. If we simply wanted a massive wall of trees (or the green band in the us) then FMNR is working far better than natos plant trees attempts.
+
+  3) this is variety and good regulation. We must comprehend what is causing the drop in diversity. And is this a natural phenomenal delay or a side effect. This is why we are cognitive agents.
+
+  4) depends on the timescale of the system affected. This is the temporal decoupling work. High volume deep water pumps extract massive volume that takes geological ages to replenish but then land subsidence reduces the overall buffer capacity”
+- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment. [sic: “natos” left as written; likely “nations'”, an uncertain reading.]
+- **t49u Q1 (baseline), answered by Jordan, as far as his words go:** historical land records, prior status, or prior use, and “what have WE cost it.” No ranking given.
+- **t49u Q2 (intent versus result), answered by Jordan, as far as his words go:** success is judged against the stated objective. Ties to the t38u GGW proxy ruling.
+- **t49u Q3 (infiltration up, richness down), answered by Jordan:** diagnose the cause of the drop; natural delay or side effect; “variety and good regulation.”
+- **t49u Q4 (timescale), answered by Jordan:** the timescale of the affected system; “This is the temporal decoupling work” (`Release/Examples/central-valley/central-valley-worked-example-v0.2.md` note 15; `Release/Examples/ohio-mississippi-mussels/ohio-mississippi-mussels-worked-example.md` line 121, on `main`).
+- **t49u Q5 (meaning of “variety”):** not addressed in t50u; still open.
+- **Check:** [verdict](LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md) and [FOUNDATIONS_AUDIT, t50u update](FOUNDATIONS_AUDIT.md).
+
+---
+
 ## E. What this file does not do
 
 - It does not amend Registry v0.3.1 / v0.3.2 or rewrite official papers.
