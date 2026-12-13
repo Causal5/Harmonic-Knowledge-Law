@@ -253,6 +253,14 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Prior art for “homomorphic” and the regulator claim:** Conant & Ashby 1970, “Every good regulator of a system must be a model of that system,” *International Journal of Systems Science* 1(2):89–97, DOI 10.1080/00207727008920220 (the theorem relates regulator events to system events by a mapping h : S → R; the paper discusses homomorphism and isomorphism); Ashby 1956, *An Introduction to Cybernetics*, ch. 11, law of requisite variety. HKL's apparent addition is applying this at the smallest affected unit, with a “micro comprises macro” composition. That composition claim needs stated conditions (see the audit).
 - **Verdict:** CI-A₀ under these definitions is **analytic**; the continuity prong remains **indeterminate — definition gap**. See [verdict](LEDGER/verdicts/V-2026-12-12-ci-a0-t44u.md) and [FOUNDATIONS_AUDIT, t44u update](FOUNDATIONS_AUDIT.md).
 
+### F6. Smallest unit scored by the problem; monocropping; gravity (t46u)
+
+- **Jordan's words (t46u), verbatim:** “The smallest unit is scored by the problem. Pae tends to respond to OIE. Our Disruptions. In Sahel it is parcels. In the muscles example it is specific species in a specific ecosystem dependency. Industrial Monocropping is a flattening macro approach which destroys micro ecological models to create a managed macro scale that is not naturally occurring nor sustainable without significant external inputs. For example. No cognitive agent can create from within the rules something that breaks intrinsic laws. There's no bomb that suddenly shuts off gravity as a natural feature” [sic: “muscles” = mussels.]
+- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment.
+- **Question 6 (t44u verdict), answered by Jordan:** the smallest unit is set by the footprint of the OIE disruption (the problem), not by the outcome.
+- **Question 4 (axiom accepted as analytic):** not answered. The gravity sentence restates the axiom and is recorded as consistent with the analytic reading, pending his explicit yes.
+- **Check:** [verdict](LEDGER/verdicts/V-2026-12-12-smallest-unit-t46u.md) and [FOUNDATIONS_AUDIT, t46u update](FOUNDATIONS_AUDIT.md).
+
 ---
 
 ## E. What this file does not do

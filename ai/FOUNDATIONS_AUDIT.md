@@ -158,3 +158,19 @@
 - **F-20:** unchanged. The core still makes no prediction by itself.
 - **Layer 0** was not edited. ARM-08 is marked answered by Jordan; adoption into Layer 0 remains his decision.
 - **Links.** [PREREG](PROPOSALS/2026-12-12-ci-a0-t44u/PREREG.md) · [ATTACK](PROPOSALS/2026-12-12-ci-a0-t44u/ATTACK.md) · [verdict](LEDGER/verdicts/V-2026-12-12-ci-a0-t44u.md)
+
+## Update 12 December 2026 — smallest unit, pre-declaration rule, and monocropping (Jordan's t46u)
+
+**TL;DR.** Jordan says the smallest unit is scored by the problem, the disruption PAE responds to, which fixes the unit before outcomes. The candidate rule returns his units for the Sahel and the mussels once the disruption is named, but is indeterminate where disruptions overlap. Monocropping is supported-with-limit as “not sustainable without significant external inputs,” not as “not sustainable at all.”
+
+- **Jordan (t46u), verbatim:** “The smallest unit is scored by the problem. Pae tends to respond to OIE. Our Disruptions. In Sahel it is parcels. In the muscles example it is specific species in a specific ecosystem dependency. Industrial Monocropping is a flattening macro approach which destroys micro ecological models to create a managed macro scale that is not naturally occurring nor sustainable without significant external inputs. For example. No cognitive agent can create from within the rules something that breaks intrinsic laws. There's no bomb that suddenly shuts off gravity as a natural feature” [sic: “muscles” = mussels.]
+- **Q6 answered by Jordan:** the unit is set by the footprint of the OIE disruption, not by the outcome. **Q4 not answered:** the gravity sentence restates the axiom; recorded as consistent with the analytic reading, pending his explicit yes. F-01 stays **analytic**.
+- **Candidate rule R-unit (not adopted):** disruption → footprint → smallest unit whose dependency it breaks, recorded before outcomes. Sahel → parcels; mussels → ebonyshell plus its skipjack host dependency; monocropping → field / soil-biota unit (Jordan did not name one). **Indeterminate — definition gap**: overlapping disruptions (Sahel policy plus drought; UMR dams, harvest, carp, habitat change) give different footprints.
+- **Prior art:** Levin 1992, “no single natural scale at which ecological phenomena should be studied” ([10.2307/1941447](https://doi.org/10.2307/1941447)); Cash et al. 2006, scale mismatch as “a problem of fit” ([10.5751/es-01759-110208](https://doi.org/10.5751/es-01759-110208)). Neither says the unit is the smallest.
+
+| Claim | Strongest support | Strongest challenge | Prior art | Ruling | Link |
+|---|---|---|---|---|---|
+| M-crop. Industrial monocropping flattens micro ecology and is not sustainable without significant external inputs. | Soil loss and A-horizon loss (SOIL-01, SOIL-02); pesticides and land-use intensification reduce soil fauna (Beaumelle et al. 2023; Phillips et al. 2024); diversification keeps services without yield loss (Tamburini et al. 2020); continuous wheat on Broadbalk yields less than rotated wheat. | Broadbalk has grown wheat continuously since 1843 and yields were maintained and increased with fertilizer, lime, herbicides, fungicides, and new cultivars; organic-based nutrient enrichment can help soil fauna; the bundle of practices is not separated. | Levin 1992; Cash et al. 2006 (scale). | **supported-with-limit** for “not sustainable without significant external inputs”; **breaks** for “not sustainable at all” | [CLAIMS_SOIL](CLAIMS_SOIL.md) · [Broadbalk review](https://doi.org/10.1016/bs.agron.2023.11.003) · [Beaumelle 2023](https://doi.org/10.1111/1365-2664.14437) |
+
+- **F-13:** unchanged, **indeterminate — data gap** (definition gap narrowed).
+- **Links.** [PREREG](PROPOSALS/2026-12-12-smallest-unit-t46u/PREREG.md) · [ATTACK](PROPOSALS/2026-12-12-smallest-unit-t46u/ATTACK.md) · [verdict](LEDGER/verdicts/V-2026-12-12-smallest-unit-t46u.md)
