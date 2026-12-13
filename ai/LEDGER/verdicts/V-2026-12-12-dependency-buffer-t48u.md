@@ -67,3 +67,31 @@ The t47u verdict and attack said TCI v7 §15 “could not be re-read” and that
 3. What separates swales, keylines and trees from tilled monocropping under “re-writing local conditions”? Is it fit to the local problem, and how is fit tested?
 4. In the Sahel, which store is “the buffer”: aquifer, root-zone soil moisture, or both?
 5. Still open: axiom-as-analytic; the meaning of “continuity”; composition conditions; the Lyapunov-basin link.
+
+## Addendum (t49u, 12 December 2026) — Jordan's answer on the PAE→OIE criterion and the biodiversity claim
+
+**TL;DR.** Jordan says trees and catchments that stop heavy erosion in a desertifying area are “alteration that is beneficial because it can reverse degredation,” and that not all deserts should be stopped. That moves the test from whether an action alters local conditions to whether it reverses degradation, which removes the t48u literal catch. The refined criterion is still **analytic with a definition gap**: no measure, baseline or timescale is given. It does not collide with the Registry. “Sapiens are not net positive for biodiversity” is **supported-with-limit**.
+
+- **Jordan (t49u), verbatim:** “Good catch but why are you inferring there and not on my definitions? I assume quality control so you can extrapolate after these are settled.
+
+  IF we have rewritten local conditions and catchments help correct it.
+
+  If an area is undergoing desertification naturally or otherwise and we stop heavy erosion by planting trees and install catchments etc. we are applying alteration that is beneficial because it can reverse degredation. Should we stop all deserts!? Nah. but should we attempt to correct degredation that increases local resilience and variety? Yes..we as a species of Sapiens are not net positive for bio diversity.”
+- [sic: “degredation” = degradation; “bio diversity” = biodiversity.]
+- **Checks run.** PREREG (`453633f`) precedes the attack (`980fa15`) and this addendum. IPBES 2019 SPM, LPI 2024 technical supplement, Holling 1973, Registry §9, Fallacy line 52 and TCI v7 §14–15 opened. Layer 0, `main` and Release not edited.
+
+| Item | Ruling | Cause / limit |
+|---|---|---|
+| t48u question 3 (what separates swales, trees and zaï pits from tilled monocropping) | **answered by Jordan, as far as his words go** | alteration that reverses degradation and increases local resilience and variety is corrective; rewriting local conditions toward degradation is OIE (our paraphrase, beside his words) |
+| His scope limit | recorded | not stopping all deserts; natural desert is not a target |
+| Refined PAE→OIE criterion | **analytic, with a definition gap** | “beneficial,” “degradation,” “resilience,” “variety” have no measure, baseline or timescale; outcome-based test vs. Registry's attempt-based PAE; ARM-14 stays `wait` |
+| Collision with Release definitions | none found | Registry tests burden; a map from “degradation” to “destabilizing burden” is not supplied |
+| BD. “Sapiens are not net positive for biodiversity” | **supported-with-limit** | IPBES 2019: 75% of land significantly altered; 66% of ocean under increasing cumulative impacts; >85% of wetland area lost; ecosystems −47% vs. natural baselines; extinction rate at least tens to hundreds of times the 10-million-year average; ~1 million species threatened. Other direction: at least 26 bird and 6 ungulate species saved; slower decline on indigenous-managed land, still declining. Definition gap: “net positive” has no stated measure |
+
+**Questions only Jordan can answer.**
+1. What measure would show “reverses degradation,” and against which baseline?
+2. Is the test about the intent of the alteration or its result?
+3. If infiltration rises but species richness falls, which decides?
+4. Does “variety” mean species richness, functional diversity, or something else?
+5. Over what timescale is “increases local resilience and variety” judged?
+6. Still open from earlier rounds: the operational threshold for “homomorphic level of need”; the measure of “monotonically freezing”; which store is “the buffer” in the Sahel; axiom-as-analytic; “continuity”; composition conditions; the Lyapunov-basin link.

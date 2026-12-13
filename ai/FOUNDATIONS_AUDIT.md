@@ -211,3 +211,18 @@
 
 - **F-13:** unchanged, **indeterminate — data gap** (definition gap narrowed).
 - **Links.** [PREREG](PROPOSALS/2026-12-12-dependency-buffer-t48u/PREREG.md) · [ATTACK](PROPOSALS/2026-12-12-dependency-buffer-t48u/ATTACK.md) · [verdict](LEDGER/verdicts/V-2026-12-12-dependency-buffer-t48u.md)
+
+## Update 12 December 2026 — refined PAE→OIE criterion and the biodiversity claim (Jordan's t49u)
+
+**TL;DR.** Jordan's answer moves the test from whether an action alters local conditions to whether it reverses degradation and increases resilience and variety. The refined criterion is analytic with a definition gap. “Sapiens are not net positive for biodiversity” is supported-with-limit.
+
+- **Jordan (t49u), verbatim:** “Good catch but why are you inferring there and not on my definitions? I assume quality control so you can extrapolate after these are settled. IF we have rewritten local conditions and catchments help correct it. If an area is undergoing desertification naturally or otherwise and we stop heavy erosion by planting trees and install catchments etc. we are applying alteration that is beneficial because it can reverse degredation. Should we stop all deserts!? Nah. but should we attempt to correct degredation that increases local resilience and variety? Yes..we as a species of Sapiens are not net positive for bio diversity.” Recorded in [GLOSSARY §F9](GLOSSARY.md); ARM-14 stays `wait`.
+- **t48u question 3 answered by Jordan, as far as his words go.** Scope limit: not stopping all deserts.
+
+| Claim | Strongest support | Strongest challenge | Prior art | Ruling | Link |
+|---|---|---|---|---|---|
+| D7′. Refined criterion: alteration that reverses degradation and increases local resilience and variety is corrective; rewriting toward degradation is OIE. | Answers the t48u literal catch. | No measure, baseline or timescale; outcome-based vs. Registry's attempt-based PAE. | Holling 1973 resilience ([10.1146/annurev.es.04.110173.000245](https://doi.org/10.1146/annurev.es.04.110173.000245)); Registry §9 | **analytic, definition gap** | [ATTACK](PROPOSALS/2026-12-12-pae-oie-criterion-t49u/ATTACK.md) |
+| BD. Sapiens are not net positive for biodiversity. | IPBES 2019: 75% of land significantly altered; ecosystems −47% vs. natural baselines; extinction rate at least tens to hundreds of times the 10-million-year average; ~1 million species threatened. | “Net positive” undefined; conservation saved species; slower decline on indigenous-managed land; LPI critiques (Toszogyova 2024; Leung 2022). | IPBES 2019 (government trust fund); LPI 2024 (ZSL/WWF) | **supported-with-limit** | [verdict addendum](LEDGER/verdicts/V-2026-12-12-dependency-buffer-t48u.md) |
+
+- **F-13:** unchanged, **indeterminate — data gap** (definition gap narrowed).
+- **Links.** [PREREG](PROPOSALS/2026-12-12-pae-oie-criterion-t49u/PREREG.md) · [ATTACK](PROPOSALS/2026-12-12-pae-oie-criterion-t49u/ATTACK.md)

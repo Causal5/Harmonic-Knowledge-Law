@@ -292,6 +292,23 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 
 ---
 
+### F9. Refined PAE→OIE criterion, deserts, biodiversity (t49u)
+
+- **Jordan's words (t49u), verbatim:** “Good catch but why are you inferring there and not on my definitions? I assume quality control so you can extrapolate after these are settled.
+
+  IF we have rewritten local conditions and catchments help correct it.
+
+  If an area is undergoing desertification naturally or otherwise and we stop heavy erosion by planting trees and install catchments etc. we are applying alteration that is beneficial because it can reverse degredation. Should we stop all deserts!? Nah. but should we attempt to correct degredation that increases local resilience and variety? Yes..we as a species of Sapiens are not net positive for bio diversity.”
+- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment. [sic: “degredation” = degradation; “bio diversity” = biodiversity.]
+- **t48u question 3 (what separates swales, keylines and trees from tilled monocropping), answered by Jordan, as far as his words go.** Our paraphrase, beside his words: alteration that reverses degradation and increases local resilience and variety is corrective; rewriting local conditions toward degradation is OIE.
+- **Scope limit he states:** “Should we stop all deserts!? Nah.” Natural desert is not a target; correcting degradation is.
+- **His objection to inference:** “why are you inferring there and not on my definitions?” Recorded as his words.
+- **Measure:** “beneficial,” “reverse degradation,” “resilience” and “variety” have no measure, baseline or timescale yet. An agent has not supplied one.
+- **Biodiversity:** “we as a species of Sapiens are not net positive for bio diversity.” Checked: supported-with-limit (IPBES 2019).
+- **Check:** [verdict addendum](LEDGER/verdicts/V-2026-12-12-dependency-buffer-t48u.md) and [FOUNDATIONS_AUDIT, t49u update](FOUNDATIONS_AUDIT.md).
+
+---
+
 ## E. What this file does not do
 
 - It does not amend Registry v0.3.1 / v0.3.2 or rewrite official papers.
