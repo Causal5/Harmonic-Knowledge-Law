@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Pre-registration: baseline, objective, cause of diversity loss, and timescale (t50u)
+- **Agent:** pre-registration (step A, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t50u words verbatim. Fixed in advance how his answers on the baseline, objective-relative success, diagnosing a diversity drop, and the timescale of the affected system are recorded, and how two claims are scored: FMNR versus tree planting (and the US “green band”), and deep pumping and subsidence.
+- **Why:** Jordan answered the t49u questions on measure and baseline, intent versus result, infiltration up with richness down, and timescale.
+- **Links:** `ai/PROPOSALS/2026-12-12-measures-timescale-t50u/PREREG.md`.
+- **What this means:** Scoring rules are fixed before the checks. His words are used as given; “natos” is left as written, with the likely reading noted as uncertain.
+
+---
+
 ## 2026-12-12 — Verifier: Jordan's refined PAE→OIE criterion recorded; biodiversity claim ruled (t49u)
 - **Agent:** verifier (step C, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t49u words (GLOSSARY §F9, ARM-14, still `wait`). Marked t48u question 3 answered as far as his words go, with his scope limit that natural deserts are not a target. Appended a t49u addendum to the t48u verdict, updated FOUNDATIONS_AUDIT.
