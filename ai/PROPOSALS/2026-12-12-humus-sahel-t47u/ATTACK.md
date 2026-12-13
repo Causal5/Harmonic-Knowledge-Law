@@ -58,7 +58,7 @@ Jordan: “a drought AFTER Monocropping cash crops in the Sahel was a drought in
 - Jordan (t47u): “Pae looks MOST at correcting OIE.” Reading recorded: the unit follows the OIE disruption that PAE corrects; external stress (drought) is the trigger it amplifies, not the unit-setter. Marked answered by Jordan.
 - **Fallacy paper** (`Release/Papers/fallacy-of-large-scale-absorbic-effort.md` line 52): “Burden growth alone does not identify OIE: exogenous disturbances, changing reference scales, delayed effects, and transfers must be considered.” Consistent in direction: an exogenous disturbance is distinguished from OIE, so drought is not itself OIE. The paper does not say drought is a “trigger” that OIE amplifies; that is Jordan's framing.
 - **Layer 0 source file** (`CorePrinciples/Causal_Integrity_Axiom.md`, not locked beyond the quoted axiom): “Natural entropy spikes E_vis major remain anticipatable via the Principle of Absorbic Effort (PAE).” This treats natural spikes as separate from agent-caused deviation, which fits treating drought as external.
-- **TCI v7 §15.** The exploratory notebook available on the box (`/workspace/tci-research/tci_notebook.ipynb`) has sections 1–11 only; §15 was not found. Earlier branch notes quote its scope note on central operators, not an exclusion of external stress from OIE. **The exclusion statement could not be checked this session.** Consistency with it is therefore **unverified**, not confirmed.
+- **TCI v7 §15.** The exploratory notebook available on the box (`/workspace/tci-research/tci_notebook.ipynb`) has sections 1–11 only; §15 was not found. Earlier branch notes quote its scope note on central operators, not an exclusion of external stress from OIE. **The exclusion statement could not be checked this session.** Consistency with it is therefore **unverified**, not confirmed. **[Correction (t48u): I opened the wrong file. §15 is in the attached HTML and says “External stress is independent of the action and is excluded from OIE.” Consistent. See t48u ATTACK §7.]**
 - Consequence for the candidate rule: the disruption is the OIE that PAE corrects (monocropping, disrupted transhumance), and drought is the trigger. This narrows the Sahel ambiguity from t46u, but only for cases where the OIE can be named before outcomes.
 
 ## 4. “Predictive PAE in conjunction with nature”
@@ -86,4 +86,4 @@ Not changed: **indeterminate — data gap** (definition gap narrowed).
 
 - Abstracts were read for Guo & Gifford, Descroix 2009/2018, Mahé & Paturel, Giannini, Yonaba, Kusserow, Moore 2025; Powlson 2022 was read in abstract plus a text extract; Albergel 1987 abstract read in French.
 - Funders were not retrieved for these papers.
-- TCI v7 §15 not located.
+- TCI v7 §15 not located. **[Correction (t48u): wrong file opened; §15 read in full in t48u.]**

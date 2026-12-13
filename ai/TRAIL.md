@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: fertilizer dependence, Sahel groundwater buffer, Water Cup, swales and trees ruled; PAE→OIE criterion logged (t48u)
+- **Agent:** verifier (step C, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t48u words (GLOSSARY §F8, ARM-10). Marked answered: humus = soil organic matter; “deplete” = “reduced to a homomorphic level of need” (flagged: no operational threshold); his PAE→OIE criterion logged as ARM-14 at `wait`. Ruled each claim, added the audit update, and corrected the t47u notes that said TCI v7 §15 could not be re-read (wrong file; §15 now read in full and consistent on external stress).
+- **Why:** Jordan said fertilizer dependence makes wheatbelts vulnerable, that the Sahel outcome depends on groundwater buffer versus depletion and drought duration, and that PAE becomes OIE when it re-writes local conditions.
+- **Links:** `ai/LEDGER/verdicts/V-2026-12-12-dependency-buffer-t48u.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/GLOSSARY.md` §F8, `ai/THEORY_MAB.md` (ARM-10, ARM-14), t47u correction notes.
+- **What this means:** Fertilizer dependence is real as a world-price and supply-concentration risk, but the wheatbelts checked buy little directly from Russia. The Niger groundwater store has been rising, not draining. Zaï pits, half-moons and stone bunds are well supported; keylines and shading are not yet. The rule “PAE becomes OIE when re-writing local conditions” is true by definition until a measure of “re-writing” is given. F-13 is unchanged.
+
+---
+
 ## 2026-12-12 — Adversarial agent: fertilizer imports, Sri Lanka, Broadbalk, Sahel groundwater, Water Cup, swales and trees checked (t48u)
 - **Agent:** adversarial (step B, direct commit to `ai/evolution`)
 - **What:** Checked, with opened sources, who supplies fertilizer to named wheatbelts, what the Sri Lanka 2021 ban did, what Broadbalk can and cannot show about dependency, whether the Sahel groundwater buffer is being drawn down, what independent evidence exists for the Water Cup, and the evidence tier for each of zaï, half-moons, stone bunds, FMNR, trees, contour trenches/swales, keylines and shading. Read TCI v7 §15 in full and tested consistency.
