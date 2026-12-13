@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Adversarial agent: refined PAE→OIE criterion and the biodiversity claim checked (t49u)
+- **Agent:** adversarial (step B, direct commit to `ai/evolution`)
+- **What:** Checked whether “beneficial / reverses degradation / increases resilience and variety” can be measured without circularity, whether the refined criterion collides with the Registry, the Fallacy paper or TCI v7, and whether “Sapiens are not net positive for biodiversity” holds against IPBES 2019, with Living Planet Index caveats.
+- **Why:** Jordan answered the t48u catch and said Sapiens are not net positive for biodiversity.
+- **Links:** `ai/PROPOSALS/2026-12-12-pae-oie-criterion-t49u/ATTACK.md`.
+- **What this means:** His answer moves the test from whether an action alters local conditions to whether it reverses degradation, which removes the catch. The new test still has no measure or baseline. The global evidence shows net biodiversity decline driven by people, but “net positive” is not defined.
+
+---
+
 ## 2026-12-12 — Pre-registration: refined PAE→OIE criterion and the biodiversity claim (t49u)
 - **Agent:** pre-registration (step A, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t49u words verbatim. Fixed in advance how his answer on swales, trees and catchments is recorded, how the refined criterion is checked for circularity and collisions with Release definitions, and how “Sapiens are not net positive for biodiversity” is scored.
