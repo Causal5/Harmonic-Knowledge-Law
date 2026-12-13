@@ -10,7 +10,7 @@
 - **t53u:** “Ah I wonder why I took the great green wall out. Probably because I didn't require it to prove the point of homomorphic effort”
 - **t54u:** “That's a good idea. Why did I do this. I believe it was that specifically. I needed to solve scalar oie versus firkd”
 
-[t54u: “firkd” is recorded as written. It is probably “field”, an uncertain reading; Jordan has been asked to confirm. Not changed.]
+[t54u: “firkd” is recorded as written. “firkd” [field — confirmed by Jordan, t55u]: “Yeah you can fix my human errors in that regard. A firkd while hilarious ain't nothin”]
 
 ## Placement
 

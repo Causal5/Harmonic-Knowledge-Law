@@ -13,9 +13,18 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — “firkd” confirmed as “field”; standing permission to correct obvious slips (t55u)
+- **Agent:** record (direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's words verbatim. t55u: “Yeah you can fix my human errors in that regard. A firkd while hilarious ain't nothin”. So “firkd” in t54u [field — confirmed by Jordan, t55u]. The verbatim t54u quote is kept in the addendum and in the t53u/t54u trail entry, beside the noted correction; the “unconfirmed” flag is removed. Recorded his standing permission: obvious typos or naming slips in his messages may be corrected with the correction noted beside the original; ask only when a slip could change meaning.
+- **Why:** Jordan confirmed the reading and gave permission for obvious corrections.
+- **Links:** `ai/PROPOSALS/2026-12-12-shelterbelt-ggw-t52u/ADDENDUM.md`.
+- **What this means:** t54u now reads “scalar oie versus field” with the original spelling kept. Obvious slips in Jordan's messages can be corrected as long as the original and the correction are both shown.
+
+---
+
 ## 2026-12-12 — Standalone Shelterbelt addendum chosen; history of the Great Green Wall section checked (t53u/t54u)
 - **Agent:** proposal (direct commit to `ai/evolution`)
-- **What:** Recorded Jordan's words verbatim. t53u: “Ah I wonder why I took the great green wall out. Probably because I didn't require it to prove the point of homomorphic effort” t54u: “That's a good idea. Why did I do this. I believe it was that specifically. I needed to solve scalar oie versus firkd” (“firkd” kept as written; probably “field”, unconfirmed.) Turned the Shelterbelt proposal into a standalone addendum, marked as Jordan's choice, and kept the archive patch as an alternative. Checked `main` history read-only: the Great Green Wall section left the current Sahel worked example in `bce3585` (16 October 2026, 12:23 AM ET, “Reconcile core definitions and publish Registry v0.3.1”); the earlier text is preserved in the archive. Collected scalar-versus-field OIE passages.
+- **What:** Recorded Jordan's words verbatim. t53u: “Ah I wonder why I took the great green wall out. Probably because I didn't require it to prove the point of homomorphic effort” t54u: “That's a good idea. Why did I do this. I believe it was that specifically. I needed to solve scalar oie versus firkd” (“firkd” kept as written.) “firkd” [field — confirmed by Jordan, t55u]. Turned the Shelterbelt proposal into a standalone addendum, marked as Jordan's choice, and kept the archive patch as an alternative. Checked `main` history read-only: the Great Green Wall section left the current Sahel worked example in `bce3585` (16 October 2026, 12:23 AM ET, “Reconcile core definitions and publish Registry v0.3.1”); the earlier text is preserved in the archive. Collected scalar-versus-field OIE passages.
 - **Why:** Jordan chose the standalone-addendum option and wondered why the Great Green Wall section was taken out.
 - **Links:** `ai/PROPOSALS/2026-12-12-shelterbelt-ggw-t52u/ADDENDUM.md`, `ai/PROPOSALS/2026-12-12-shelterbelt-ggw-t52u/sahel-archive-shelterbelt.patch`.
 - **What this means:** The Shelterbelt reference now lives in its own addendum beside the archived Great Green Wall section. The commit records show a definition reconciliation and withdrawn completion claims, but do not say why the Great Green Wall section was removed; Jordan's stated reason is recorded as his words.
