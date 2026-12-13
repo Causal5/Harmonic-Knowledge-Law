@@ -240,6 +240,19 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Lyapunov basins:** Jordan states a link; not defined here.
 - **Check:** [FOUNDATIONS_AUDIT, t40u update](FOUNDATIONS_AUDIT.md).
 
+### F5. Local, reality, break, and homomorphic (t44u, t45u)
+
+- **Jordan's words (t44u), verbatim:** “Local in context of the African Sahel means that FMNR to smaller homomorphic parcels. Local in general is going to define the smallest buffer applicable and agents need to adapt a solution (even centralized) to the homomorphic conditions of the smallest affected unit of the problem/solution pair. Reality means Ontic reality. Causal reality a human has a trajectory through. *Break* reality in context of the irreducible axiom: we cannot damage ontic reality or degrade it's intrinsic laws or continuity by any AGENTIC actions. We can say this as nothing from within system A can be LARGER than System A. More than that. Something subject to system As rules can not deny the rules. Only engineer in congruence to them.” [sic: “it's” = its; “system As” = system A's.]
+- **Jordan's words (t45u), verbatim:** “Homomorphic is meaning a structure preserving map. Humanity must applily absorbic effort against a structure preserving map of their specific locality. Because I am saying micro comprises macro therefore homorphic effort (requisite variety is necessary that matches the variety of the problems couple with good regulator theorem)” [sic: “applily” = apply or applied (unclear); “homorphic” = homomorphic; “couple” = coupled or coupled with.]
+- **Status:** recorded as Jordan's own definitions. Not agent definitions. Not a Registry amendment. Layer 0 not edited.
+- **local (Sahel):** FMNR applied to smaller homomorphic parcels (t44u).
+- **local (general):** the smallest buffer applicable; agents adapt a solution, even a centralized one, to the homomorphic conditions of the smallest affected unit of the problem/solution pair (t44u).
+- **homomorphic:** a structure-preserving map (t45u). The term is intentional. It does **not** mean “homogeneous.” The question raised after t44u is closed by Jordan's answer.
+- **reality:** ontic reality; “causal reality a human has a trajectory through” (t44u).
+- **break (CI-A₀):** damage ontic reality, or degrade its intrinsic laws or continuity, by agentic action (t44u). Restated as: nothing within system A can be larger than system A; what is subject to A's rules cannot deny them, only engineer in congruence.
+- **Prior art for “homomorphic” and the regulator claim:** Conant & Ashby 1970, “Every good regulator of a system must be a model of that system,” *International Journal of Systems Science* 1(2):89–97, DOI 10.1080/00207727008920220 (the theorem relates regulator events to system events by a mapping h : S → R; the paper discusses homomorphism and isomorphism); Ashby 1956, *An Introduction to Cybernetics*, ch. 11, law of requisite variety. HKL's apparent addition is applying this at the smallest affected unit, with a “micro comprises macro” composition. That composition claim needs stated conditions (see the audit).
+- **Verdict:** CI-A₀ under these definitions is **analytic**; the continuity prong remains **indeterminate — definition gap**. See [verdict](LEDGER/verdicts/V-2026-12-12-ci-a0-t44u.md) and [FOUNDATIONS_AUDIT, t44u update](FOUNDATIONS_AUDIT.md).
+
 ---
 
 ## E. What this file does not do
