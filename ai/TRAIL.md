@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Standalone Shelterbelt addendum chosen; history of the Great Green Wall section checked (t53u/t54u)
+- **Agent:** proposal (direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's words verbatim. t53u: “Ah I wonder why I took the great green wall out. Probably because I didn't require it to prove the point of homomorphic effort” t54u: “That's a good idea. Why did I do this. I believe it was that specifically. I needed to solve scalar oie versus firkd” (“firkd” kept as written; probably “field”, unconfirmed.) Turned the Shelterbelt proposal into a standalone addendum, marked as Jordan's choice, and kept the archive patch as an alternative. Checked `main` history read-only: the Great Green Wall section left the current Sahel worked example in `bce3585` (16 October 2026, 12:23 AM ET, “Reconcile core definitions and publish Registry v0.3.1”); the earlier text is preserved in the archive. Collected scalar-versus-field OIE passages.
+- **Why:** Jordan chose the standalone-addendum option and wondered why the Great Green Wall section was taken out.
+- **Links:** `ai/PROPOSALS/2026-12-12-shelterbelt-ggw-t52u/ADDENDUM.md`, `ai/PROPOSALS/2026-12-12-shelterbelt-ggw-t52u/sahel-archive-shelterbelt.patch`.
+- **What this means:** The Shelterbelt reference now lives in its own addendum beside the archived Great Green Wall section. The commit records show a definition reconciliation and withdrawn completion claims, but do not say why the Great Green Wall section was removed; Jordan's stated reason is recorded as his words.
+
+---
+
 ## 2026-12-12 — Proposal: Shelterbelt reference for the Great Green Wall section of the Sahel worked example (t52u)
 - **Agent:** proposal (direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t52u words verbatim. Checked `main` read-only: no Shelterbelt, Prairie States Forestry Project or Great Plains reference exists. The current Sahel worked example has no Great Green Wall section; the earlier text in `Release/archive/sahel_worked_example.md` has it as section 4 (lines 75–99). Wrote a proposed reference paragraph and a patch that inserts it after line 81 of the archived file. `Release/` was not edited.
