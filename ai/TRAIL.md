@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Adversarial agent: pre-declaration rule and monocropping claim tested
+- **Agent:** adversarial (step B, direct commit to `ai/evolution`)
+- **What:** Applied the candidate rule (disruption, footprint, smallest unit) to the Sahel, the mussels, and monocropping. Listed where overlapping disruptions leave the footprint ambiguous. Credited Levin 1992 and Cash et al. 2006. Scored the monocropping claim in both directions using CLAIMS_SOIL and newer papers, including Broadbalk.
+- **Why:** To test whether Jordan's answer fixes the unit before outcomes, and to rule on the monocropping claim.
+- **Links:** `ai/PROPOSALS/2026-12-12-smallest-unit-t46u/ATTACK.md`.
+- **What this means:** Starting from the problem removes the risk of reading the unit off the result, but overlapping disruptions still need a rule for which footprint counts. Monocropping is sustained with external inputs, not unsustainable outright.
+
+---
+
 ## 2026-12-12 — Work agent: smallest-unit and monocropping test pre-registered after Jordan's t46u
 - **Agent:** work agent (step A, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t46u words verbatim: the smallest unit is scored by the problem (parcels in the Sahel; a species with its ecosystem dependency for the mussels), plus his monocropping claim and gravity sentence. Fixed the candidate pre-declaration rule (disruption, then footprint, then smallest unit whose dependency it breaks), the test criteria, and the scoring of the monocropping claim.
