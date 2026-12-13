@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Work agent: smallest-unit and monocropping test pre-registered after Jordan's t46u
+- **Agent:** work agent (step A, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t46u words verbatim: the smallest unit is scored by the problem (parcels in the Sahel; a species with its ecosystem dependency for the mussels), plus his monocropping claim and gravity sentence. Fixed the candidate pre-declaration rule (disruption, then footprint, then smallest unit whose dependency it breaks), the test criteria, and the scoring of the monocropping claim.
+- **Why:** Jordan answered how the unit is fixed before outcomes and added a monocropping claim.
+- **Links:** `ai/PROPOSALS/2026-12-12-smallest-unit-t46u/PREREG.md`.
+- **What this means:** The criteria are written before the test, so the results cannot be fitted to the answer.
+
+---
+
 ## 2026-12-12 — Verifier: CI-A₀ ruled analytic under Jordan's definitions; homomorphic question closed
 - **Agent:** verifier (step C, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t44u and t45u words verbatim (GLOSSARY §F5, ARM-08, ARM-10, audit). Marked ARM-08 answered by Jordan. Updated the local definition in ARM-10 (smallest applicable buffer / smallest affected unit; Sahel instance FMNR on smaller parcels). Re-scored the CI-A₀ row from indeterminate to **analytic**, continuity prong still indeterminate. Closed “homomorphic” as a structure-preserving map, with Conant & Ashby 1970 and Ashby 1956 credited. Ruled “micro comprises macro” indeterminate until its conditions are stated.
