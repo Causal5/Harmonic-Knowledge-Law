@@ -174,3 +174,19 @@
 
 - **F-13:** unchanged, **indeterminate — data gap** (definition gap narrowed).
 - **Links.** [PREREG](PROPOSALS/2026-12-12-smallest-unit-t46u/PREREG.md) · [ATTACK](PROPOSALS/2026-12-12-smallest-unit-t46u/ATTACK.md) · [verdict](LEDGER/verdicts/V-2026-12-12-smallest-unit-t46u.md)
+
+## Update 12 December 2026 — humus trajectory and Sahel drought amplification (Jordan's t47u)
+
+**TL;DR.** On an infinite horizon, humus under tilled industrial monocropping decreases relative to the pre-conversion level; without erosion it levels off at a lower equilibrium, and with erosion the A-horizon can be depleted. The Sahel drought damage amplified by land-use disruption is supported-with-limit.
+
+- **Jordan (t47u), verbatim:** “Industrial till Monocropping given the fact that it REQUIRES external inputs such as lime and fertilizer and then bio diversity reducing agrochems - depeletes hummus. Given an infinite trajectory will the humus increase or decrease? Pae looks MOST at correcting OIE (but we can also apply predictive pae in conjunction with nature.) this is what the Maharashtra paper on the Paani foundation's water cup is about. a drought AFTER Monocropping cash crops in the Sahel was a drought in lack of rain causes a problem in the land due to the lack of water absorption and horizontal deceleration from the OIE of disrupting transhumence and Monocropping” [sic: “depeletes hummus” = depletes humus; “transhumence” = transhumance.]
+- **Overlap question answered by Jordan:** the unit follows the OIE disruption that PAE corrects; drought is the trigger it amplifies. Consistent with Fallacy line 52. TCI v7 §15 could not be re-read (available notebook has sections 1–11).
+- **“Predictive PAE in conjunction with nature”:** recorded as Jordan's term, linked to the Paani Water Cup example; not defined.
+
+| Claim | Strongest support | Strongest challenge | Prior art | Ruling | Link |
+|---|---|---|---|---|---|
+| H. On an infinite trajectory, humus under tilled industrial monocropping decreases. | Conversion to cropland: −42% (native forest to crop), −59% (pasture to crop) (Guo & Gifford 2002); arable SOC 38–67% of pre-clearance (Powlson et al. 2022); erosion far above soil formation (Montgomery 2007); 35 ± 11% of Corn Belt cultivated area lost its A-horizon (Thaler et al. 2021). | Without erosion SOC moves toward a lower equilibrium and levels off (Poulton et al. 2018; Powlson et al. 2022); Broadbalk mineral N plots slightly above unfertilized, manure plots much higher; exceptions (Cerrado conversion, irrigation); Moore et al. 2025 challenges steady state for tilled maize/soybean. | Equilibrium soil-carbon models (Poulton et al.). | **supported-with-limit** | [Guo & Gifford](https://doi.org/10.1046/j.1354-1013.2002.00486.x) · [Powlson 2022](https://doi.org/10.1177/00307270221082113) |
+| S. The Sahel drought damage was amplified by land-use OIE (reduced infiltration, faster runoff). | Runoff rose during the drought in Sahelian zones; first paradox “mostly driven by LULCC” (Descroix et al. 2018); Albergel 1987; Mahé & Paturel 2009. | Rainfall deficit mainly ocean-forced (Giannini et al. 2003); Sudanian runoff fell; climate and human effects not fully separated; re-greening debate (Kusserow 2017). | Sahelian paradox literature. | **supported-with-limit** (scope limit) | [Descroix 2018](https://doi.org/10.3390/w10060748) · [Giannini 2003](https://doi.org/10.1126/science.1089357) |
+
+- **F-13:** unchanged, **indeterminate — data gap** (definition gap narrowed).
+- **Links.** [PREREG](PROPOSALS/2026-12-12-humus-sahel-t47u/PREREG.md) · [ATTACK](PROPOSALS/2026-12-12-humus-sahel-t47u/ATTACK.md) · [verdict](LEDGER/verdicts/V-2026-12-12-humus-sahel-t47u.md)

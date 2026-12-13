@@ -261,6 +261,14 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Question 4 (axiom accepted as analytic):** not answered. The gravity sentence restates the axiom and is recorded as consistent with the analytic reading, pending his explicit yes.
 - **Check:** [verdict](LEDGER/verdicts/V-2026-12-12-smallest-unit-t46u.md) and [FOUNDATIONS_AUDIT, t46u update](FOUNDATIONS_AUDIT.md).
 
+### F7. Humus trajectory, PAE correcting OIE, predictive PAE, Sahel drought (t47u)
+
+- **Jordan's words (t47u), verbatim:** “Industrial till Monocropping given the fact that it REQUIRES external inputs such as lime and fertilizer and then bio diversity reducing agrochems - depeletes hummus. Given an infinite trajectory will the humus increase or decrease? Pae looks MOST at correcting OIE (but we can also apply predictive pae in conjunction with nature.) this is what the Maharashtra paper on the Paani foundation's water cup is about. a drought AFTER Monocropping cash crops in the Sahel was a drought in lack of rain causes a problem in the land due to the lack of water absorption and horizontal deceleration from the OIE of disrupting transhumence and Monocropping” [sic: “depeletes hummus” = depletes humus; “transhumence” = transhumance.]
+- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment.
+- **Overlap question (t46u verdict, Q1), answered by Jordan:** the unit follows the OIE disruption that PAE corrects; external stress (drought) is the trigger it amplifies, not the unit-setter.
+- **“Predictive PAE in conjunction with nature”:** Jordan's term, linked by him to the Maharashtra Paani Foundation Water Cup example (`Release/Examples/paani-water-cup-hydrological-pae.md`). Not defined beyond his words.
+- **Check:** [verdict](LEDGER/verdicts/V-2026-12-12-humus-sahel-t47u.md) and [FOUNDATIONS_AUDIT, t47u update](FOUNDATIONS_AUDIT.md).
+
 ---
 
 ## E. What this file does not do
