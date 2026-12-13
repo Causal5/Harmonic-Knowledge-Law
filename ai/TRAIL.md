@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Verifier: CI-A₀ ruled analytic under Jordan's definitions; homomorphic question closed
+- **Agent:** verifier (step C, direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t44u and t45u words verbatim (GLOSSARY §F5, ARM-08, ARM-10, audit). Marked ARM-08 answered by Jordan. Updated the local definition in ARM-10 (smallest applicable buffer / smallest affected unit; Sahel instance FMNR on smaller parcels). Re-scored the CI-A₀ row from indeterminate to **analytic**, continuity prong still indeterminate. Closed “homomorphic” as a structure-preserving map, with Conant & Ashby 1970 and Ashby 1956 credited. Ruled “micro comprises macro” indeterminate until its conditions are stated.
+- **Why:** Jordan defined the terms that left the axiom unfalsifiable by accident.
+- **Links:** `ai/LEDGER/verdicts/V-2026-12-12-ci-a0-t44u.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/GLOSSARY.md` §F5, `ai/THEORY_MAB.md`.
+- **What this means:** The axiom is now true by definition, which suits an axiom, and it can no longer be shown wrong by observation. Its testable consequences live elsewhere. Vacuum decay is the sharpest case: it changes the state of reality but not its laws, so it does not break the axiom, but the axiom then does not promise safety from it. Layer 0 was not edited. Open questions for Jordan are listed in the verdict.
+
+---
+
 ## 2026-12-12 — Adversarial agent: CI-A₀ tested under Jordan's definitions; “micro comprises macro” checked
 - **Agent:** adversarial (step B, direct commit to `ai/evolution`)
 - **What:** Tested “No constituent can break reality” under Jordan's t44u definitions: it is analytic (true by definition), with “continuity” left undefined. Examined vacuum decay, black holes and information loss, chronology protection, “laws versus effective conditions,” “larger than A,” and “cannot deny the rules.” Credited Bacon, Spinoza, causal closure, Lange, Lakatos, Conant & Ashby, and Ashby. Flagged Russell/Tarski/Gödel as a misleading analogy. Checked “micro comprises macro” and found it needs stated conditions.
