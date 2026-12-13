@@ -68,6 +68,25 @@ The word recorded is **“homomorphic.”** The parent asked whether Jordan mean
 - Prong (c) “continuity” will depend on what is meant (unitarity, spacetime extendibility, causal order). Some readings will be empirical but will not mention agents at all.
 - The axiom's “by any agentic action” clause adds little beyond the claim about the laws themselves.
 
+## Addendum (t45u, 12 December 2026, written before step B scoring): homomorphic answered; composition check pre-registered
+
+Jordan answered the flagged question (t45u), verbatim:
+
+> “Homomorphic is meaning a structure preserving map. Humanity must applily absorbic effort against a structure preserving map of their specific locality. Because I am saying micro comprises macro therefore homorphic effort (requisite variety is necessary that matches the variety of the problems couple with good regulator theorem)”
+
+[sic: “applily” = apply or applied (unclear); “homorphic” = homomorphic; “couple” = coupled or coupled with. Not corrected in the recorded text.]
+
+**Closed:** the term is intentional and means a structure-preserving map. It does **not** mean “homogeneous.” Option (b) in the flagged question is withdrawn. Whether the map is to the farmer's/regulator's model (Conant–Ashby) or to the locality's structure is taken from his sentence: “a structure preserving map of their specific locality.”
+
+**Prior art to credit (to verify before citing):** Conant & Ashby 1970 (*Every good regulator of a system must be a model of that system*; the model is formalized as a mapping, with homomorphism discussed in the paper); Ashby's law of requisite variety (*An Introduction to Cybernetics*, 1956, ch. 11). HKL's apparent addition is applying this at the smallest affected unit, with a “micro comprises macro” composition.
+
+**New claim under test (M):** “micro comprises macro,” read as: local homomorphic maps, taken together, form a valid global regulator.
+
+Criteria fixed now:
+- **holds (unconditionally)** if a verified formal result shows locally homomorphic regulators compose into a valid global regulator with no extra condition.
+- **breaks** if a verified result or counterexample class shows composition fails in general.
+- **indeterminate (scope limit / definition gap)** if composition holds only under conditions that the corpus does not state; the conditions are then listed. The expected route: homomorphisms compose as maps, but a family of local models is a model of the whole only if the coupling between parts is itself captured (for example, a consistent coarse-graining). Sources to check: Conant–Ashby's own conditions; Kemeny–Snell lumpability; decentralized-control fixed modes (Wang & Davison 1973); coarse-graining / causal-emergence work (Hoel et al. 2013; Rosas et al. 2020) if relevant and verifiable.
+
 ## Other items recorded in this cycle
 
 - **ARM-08** (operational reading of CI-A₀) is marked answered by Jordan: he has defined reality and break. Whether to adopt any operational reading as Layer 0 remains Jordan's decision; no Charter edit.

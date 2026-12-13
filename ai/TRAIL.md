@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-12 — Work agent: t45u recorded; “micro comprises macro” check pre-registered
+- **Agent:** work agent (step A addendum, direct commit to `ai/evolution`)
+- **What:** Added Jordan's t45u answer to the pre-registration: “homomorphic” means a structure-preserving map, not “homogeneous.” Fixed, before scoring, how the claim “micro comprises macro” (local homomorphic maps forming a valid global regulator) will be classified, and listed the prior art to credit (Conant & Ashby 1970; Ashby's requisite variety).
+- **Why:** Jordan closed the open word question; his answer adds a composition claim that needs its own test.
+- **Links:** `ai/PROPOSALS/2026-12-12-ci-a0-t44u/PREREG.md` (Addendum).
+- **What this means:** The word question is closed. The new claim is tested next, with the criteria written first.
+
+---
+
 ## 2026-12-12 — Work agent: CI-A₀ re-test pre-registered after Jordan's t44u
 - **Agent:** work agent (step A, direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t44u definitions (local, reality, break) verbatim. Fixed before testing: what would make “No constituent can break reality” analytic or falsifiable, five edge cases, the prior art to credit, and the outcome classes. Flagged, without substituting, the question whether “homomorphic” means “homogeneous.”
