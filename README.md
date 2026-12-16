@@ -2,9 +2,7 @@
 
 This repository contains the Causal Ethics, Harmonic Knowledge Law, Delta-Self, and Symbolic Language Processing research program. The main publication branch is `main`. The established corpus, working drafts, historical sources, reviews, and experimental code are indexed separately by status.
 
-**Latest publication: 30 October 2026 — Registry v0.3.2.** Additive definitions from the [Ohio–Mississippi mussel worked example](Release/Examples/ohio-mississippi-mussels/README.md): sink impairment, OIE temporal classes, renewal coverage, and corrective dependency. See the [30 October decision record](Release/Registry/definition-decisions-2026-10-30.md).
-
-**16 October 2026 — Definition reconciliation.** Registry v0.3.1 and the core papers now separate principle, expenditure, achieved correction, and viability. Start with the [definition decisions](Release/Registry/definition-decisions-2026-10-16.md) and [publication notes](Release/Reviews/publication-notes-2026-10-16.md). The [September publication index](Release/PUBLICATION-INDEX.md) preserves the recovered source record; the [changelog](CHANGELOG.md) tracks both checkpoints.
+**The [Release](Release/README.md) folder is the current source of truth.** Where a file elsewhere in this repository disagrees with Release, Release governs. Older versions removed from `main` remain in the git history. The [changelog](CHANGELOG.md) records what changed and when.
 
 ## Start reading
 
@@ -39,7 +37,7 @@ The existing [interactive map](https://causal5.github.io/Harmonic-Knowledge-Law/
 
 ## Document authority
 
-Repository publication makes a document accessible; its stated status determines whether it is current, a draft, a historical source, or a review. The [v0.3.1 registry](Release/Registry/causal-ethics-master-symbol-registry.md) remains current. The v0.4 draft and other recovered manuscripts do not automatically supersede established papers. Cross-document consistency and empirical validation remain active work; see the [architecture policy](Release/ARCHITECTURE.md).
+Repository publication makes a document accessible; its stated status determines whether it is current, a draft, a historical source, or a review. The [v0.3.2 registry](Release/Registry/causal-ethics-master-symbol-registry.md) is current. The v0.4 draft and other recovered manuscripts do not automatically supersede established papers. Cross-document consistency and empirical validation remain active work; see the [architecture policy](Release/ARCHITECTURE.md).
 
 ## License
 
