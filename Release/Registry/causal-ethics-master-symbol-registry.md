@@ -11,6 +11,9 @@ reconciled to v0.3.1 remain valid. The
 [30 October decision record](definition-decisions-2026-10-30.md) gives the
 reasons and the worked example that exposed each gap.
 
+Section 0.1 states the foundational axiom CI-A₀ with its defined terms
+(added 16 December 2026). It changes no symbol definition.
+
 Version 0.3.1 preserved the conceptual meaning of v0.3 and reconciled its
 measurement vocabulary with the current Worldline, Extension, HKL, and AEF
 papers. The separate v0.4 research draft is not promoted by either revision.
@@ -40,6 +43,39 @@ These are complementary roles, not a derivation of one theory from another.
 12. Software identifiers do not define theoretical quantities.
 
 An application may omit indices only after fixing them unambiguously.
+
+### 0.1 Foundational axiom (CI-A₀)
+
+**CI-A₀.** No constituent can break reality.
+
+The terms carry Jordan's definitions of 12 December 2026, quoted as recorded
+on the `ai/evolution` branch (GLOSSARY §F5; verdict
+`V-2026-12-12-ci-a0-t44u`), with spelling normalized:
+
+- **Reality:** "Ontic reality. Causal reality a human has a trajectory through."
+- **Break:** "we cannot damage ontic reality or degrade its intrinsic laws or
+  continuity by any AGENTIC actions."
+- **Restatement:** "nothing from within system A can be LARGER than System A.
+  More than that. Something subject to system A's rules can not deny the rules.
+  Only engineer in congruence to them."
+
+**Status.** CI-A₀ is a foundational, irreducible axiom. Under these
+definitions it is analytic: true by the meaning of its terms, so no
+observation can count against it. It does no empirical work by itself; the
+empirical claims belong to its corollaries and companion claims (CI-C₁ in
+[CorePrinciples/Causal_Integrity_Axiom.md](../../CorePrinciples/Causal_Integrity_Axiom.md), the
+claim that agent-reachable conditions are bounded by conditions nature has
+already produced, and the requisite-variety matching claim), which are tested
+separately.
+
+**Open term.** Which continuity is meant (spacetime structure, causal order,
+unitary evolution, or another) is not yet defined.
+
+**Scope.** A change of state within the laws, such as a hypothetical
+agent-triggered vacuum decay, is not a break under these definitions, so the
+axiom does not by itself rule such events out. Formal self-reference results
+(Gödel, Tarski, Russell) concern provability and definability in formal
+systems and are not support for CI-A₀.
 
 ## I. Ontology, state, and boundaries
 
