@@ -18,5 +18,5 @@ of the example applies them. The Yangtze material in §8 is a cross-basin
 analog, not part of this example's boundary.
 
 **Open empirical steps:** renewal coverage for ebonyshell above and below
-Keokuk, if recruitment data exist; monitoring of the planned Keokuk fish
-passage as a test of pathway restoration.
+Keokuk, if recruitment data exist; monitoring of host-fish passage at Keokuk
+(Lock and Dam 19), if access improves, as a test of pathway restoration.
