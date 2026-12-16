@@ -205,10 +205,11 @@ spawning-ground restoration. [R5] That is the definition in use: substitution
 maintained the stock; only substitution combined with pathway restoration
 offered autonomous renewal.
 
-**Prospective test.** A fish passage at Keokuk, being prepared by the U.S.
-Army Corps of Engineers as of 2023, would let the ebonyshell case test
-pathway restoration directly: monitor skipjack passage and subsequent upstream
-recruitment. [R6]
+**Prospective test.** The fish passage project the U.S. Army Corps of
+Engineers described in 2023 is at Lock and Dam 22 near Saverton, Missouri,
+not at Keokuk. [R6] If skipjack access improves at Keokuk (Lock and Dam 19),
+the ebonyshell case could test pathway restoration directly: monitor skipjack
+passage and subsequent upstream recruitment.
 
 ## 5. Coupled renewal
 
@@ -304,7 +305,7 @@ for any species.
 - No universal attribution horizon, margin for "materially shorter" buffer, or threshold for renewal coverage is adopted.
 - No reproductive Allee threshold is assumed for unionids.
 - No field ACR, $\eta_{TM}$, or buffer has been computed for the mussel case. Computing $\eta^{nat}_{TM}$ for ebonyshell above and below Keokuk would be the first application, if recruitment data exist.
-- The incremental predictive value of HKL over the established concepts in §7 remains the next substantive test. The Keokuk fish passage and the Yangtze sturgeon program (whether wild-born fish mature and spawn) are the most direct prospective tests in view.
+- The incremental predictive value of HKL over the established concepts in §7 remains the next substantive test. Improved host-fish access at Keokuk (Lock and Dam 19), if it comes, and the Yangtze sturgeon program (whether wild-born fish mature and spawn) are the most direct prospective tests in view.
 
 ## References
 
