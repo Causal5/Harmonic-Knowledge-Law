@@ -2,6 +2,10 @@
 
 This log records repository changes. Publication dates do not imply scientific validation or the completion of a draft's proposed work.
 
+## 2026-12-16 — Superseded files removed from `main`
+
+Removed seven files outside Release whose subject Release now covers with different definitions: an early Four Pillars draft, three CorePrinciples documents that define HKL as a Ricci-flow law with an HKL-AI score, and three early PDFs on PAE elevation, the Delta-Self as a thermodynamic vector, and paradox closure. Release is the current source of truth; the removed files remain in the git history.
+
 ## 2026-11-24 — Central Valley worked example v0.2
 
 Integrated the Tulare Lake results into the [current worked example](Release/Examples/central-valley/central-valley-worked-example-v0.2.md). The [archive note](archive/worked-examples/README.md) records why v0.1 was superseded. The standalone reconciliation remains accessible in the preceding commit.
