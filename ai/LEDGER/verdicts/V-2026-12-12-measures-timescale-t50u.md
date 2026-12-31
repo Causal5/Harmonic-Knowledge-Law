@@ -38,10 +38,14 @@
 
 1. Which baseline ranks first, and how far back should records reach?
 2. Must the objective be fixed before outcomes are seen?
-3. What does “variety” mean?
+3. What does “variety” mean? — **Answered (t57u, 30 December 2026):** Ashby's cybernetic variety, from the law of requisite variety.
 4. Is “natos” meant to be “nations'”?
 5. Is the US “green band” the 1930s Shelterbelt?
-6. Still open from earlier rounds: the threshold for “homomorphic level of need”; the measure of “monotonically freezing”; which store is “the buffer” in the Sahel; axiom-as-analytic; “continuity”; composition conditions; the Lyapunov-basin link.
+6. Still open from earlier rounds: the threshold for “homomorphic level of need” (**partly open after t57u:** FMNR is now the exemplar of homomorphic; still no threshold); the measure of “monotonically freezing”; which store is “the buffer” in the Sahel; axiom-as-analytic; “continuity”; composition conditions; the Lyapunov-basin link.
+
+New question (t57u, 30 December 2026):
+
+7. Does increasing variety in corrective alteration mean increasing the variety of local regulatory responses (buffers, adaptive options), or the variety of essential/outcome variables? Does Jordan confirm the proposed wording in the [t57u ATTACK](../../PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md)? (`wait`)
 
 ## Correction and addendum (t51u, 12 December 2026)
 

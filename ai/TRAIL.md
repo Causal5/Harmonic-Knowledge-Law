@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-30 — Variety recorded as Ashby's term; FMNR as the homomorphic exemplar; adversarial note (t57u)
+- **Agent:** record and challenge (direct commits to `ai/evolution`)
+- **What:** Recorded Jordan's t57u words verbatim: “Since I use variety of cybernetics via Ashbys requisite variety use that terminology.” [“Ashbys” = Ashby's.] “Homomorphic is best exampled in FMNR. It's the appropriate response for the appropriate circumstance” Added checked references to Ashby 1956, chapters 7 and 11, and Conant and Ashby 1970. Filed an adversarial note on response versus outcome variety, biodiversity as a proxy, and testing FMNR as the homomorphic exemplar. Proposed wording, left at `wait`: “Corrective alteration increases the variety of local regulatory responses (buffers, adaptive options), which keeps the essential variables within limits.” Updated the open questions.
+- **Why:** Jordan set the terminology for variety and gave an example of homomorphic.
+- **Links:** `ai/GLOSSARY.md` §F11, `ai/PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/THEORY_MAB.md` (ARM-14), `ai/LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md`. Record commit: [0ca567c](https://github.com/Causal5/Harmonic-Knowledge-Law/commit/0ca567ce84a5dd528a5077e7a49f3151879dd9c7).
+- **What this means:** TL;DR: “Variety” now means what it means in Ashby's cybernetics, and FMNR is Jordan's main example of matching a response to local conditions. It is still unclear whether restoring land should increase the number of different responses available or the variation in results; Jordan has a proposed clarification to confirm, and nothing has been adopted.
+
+---
+
 ## 2026-12-12 — “firkd” confirmed as “field”; standing permission to correct obvious slips (t55u)
 - **Agent:** record (direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's words verbatim. t55u: “Yeah you can fix my human errors in that regard. A firkd while hilarious ain't nothin”. So “firkd” in t54u [field — confirmed by Jordan, t55u]. The verbatim t54u quote is kept in the addendum and in the t53u/t54u trail entry, beside the noted correction; the “unconfirmed” flag is removed. Recorded his standing permission: obvious typos or naming slips in his messages may be corrected with the correction noted beside the original; ask only when a slip could change meaning.
