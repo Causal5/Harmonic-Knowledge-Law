@@ -106,3 +106,12 @@ Key statements from Shalizi and Crutchfield 2001, verbatim from the arXiv text:
 - It does not change Δ-Self, the Registry, or Layer 0.
 - It does not propose a base-theory arm. If Jordan wants computational mechanics cited as prior art, that is a citation decision for him.
 - It does not treat the unavailable chat transcripts as sources.
+
+## Addendum (t61u, 31 December 2026)
+
+- **Jordan (t61u), verbatim:** “I find it wonderful when preexisting fields are close. I believe this helps me out. Particularly because I am extending their knowledge set. And I truly had never heard of their work prior to my formulation of the delta self. Which is to put it simply. A thermodynamically constrained and geometrically governed answer to what is self. Ultimately it is a delta coordinate in a causal structure”
+- **His statement:** Δ-Self was formulated independently, before he knew of Crutchfield and Shalizi: “I truly had never heard of their work prior to my formulation of the delta self.” Recorded as his statement. This comparison does not test priority or independence.
+- **His view of the closeness:** “I find it wonderful when preexisting fields are close. I believe this helps me out. Particularly because I am extending their knowledge set.”
+- **His one-line definition:** “A thermodynamically constrained and geometrically governed answer to what is self. Ultimately it is a delta coordinate in a causal structure”. Recorded in [GLOSSARY §F14](../../GLOSSARY.md).
+- **Literal-reading note:** “thermodynamically constrained” is stated in `Release/Delta-Self/delta-self-2.md` lines 59, 66 and 85. The current Worldline mentions thermodynamic and dependency costs (line 466) but gives no equation for the constraint. The historical consolidated v2.1 (§9–10) states $E_{PAE} \ge E_{OIE}$ and the Landauer limit, and does not replace the Worldline. “Geometrically governed”: Worldline line 307 says the curvature proxy “is not generally coordinate-invariant geometric curvature.”
+- **Effect on the t60u ruling:** none. Independent formulation does not change the mapping. The closeness remains **supported-with-limit**, and computational mechanics remains prior art to cite for the shared history-to-future idea.

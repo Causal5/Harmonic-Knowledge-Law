@@ -397,6 +397,19 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 
 ---
 
+### F14. Δ-Self in one line; independent formulation (t61u)
+
+- **Jordan's words (t61u, 31 December 2026, America/New_York), verbatim:** “I find it wonderful when preexisting fields are close. I believe this helps me out. Particularly because I am extending their knowledge set. And I truly had never heard of their work prior to my formulation of the delta self. Which is to put it simply. A thermodynamically constrained and geometrically governed answer to what is self. Ultimately it is a delta coordinate in a causal structure”
+- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment. Layer 0 not edited. `Release/` on `main` remains authoritative.
+- **One-line definition (Jordan):** Δ-Self is “A thermodynamically constrained and geometrically governed answer to what is self. Ultimately it is a delta coordinate in a causal structure”.
+- **Links to `Release/` on `main`:** [Worldline formalization](https://github.com/Causal5/Harmonic-Knowledge-Law/blob/main/Release/Delta-Self/delta-self-worldline-formalization.md), lines 69–75 ($S_\Phi(t)$, the history-conditioned accessible state structure) and §7, lines 263–321 (Δ-Self as history-dependent deviation, including the curvature proxy and $\|\Delta\mathrm{Self}\|$). Line 478: “It identifies identity with historically realized position and deviation along a causal worldline.”
+- **“Thermodynamically constrained”:** stated in the earlier concept essay, `Release/Delta-Self/delta-self-2.md` line 59 (“Constrained by thermodynamics.”), line 66 (“It cannot violate thermodynamic constraint.”), and line 85 (“Under bounded energy feasibility.”). The current Worldline says capable agents “incur and potentially absorb the resulting thermodynamic and dependency costs” (line 466), and says the ledger's append-only property “does not imply lossless physical memory” and the coordinate theorem “does not, by itself, derive thermodynamic irreversibility” (line 211). No equation stating the thermodynamic constraint was found in the current Worldline or Extension. The historical `Release/Working/delta-self-consolidated-v2.1.md` §9–10 (lines 187–206) gives $E_{PAE} \ge E_{OIE}$ and the Landauer limit, but it “does not replace the current Worldline parent.” So the phrase is supported as a stated constraint in the concept essay, without a current formal statement. No constraint is supplied here.
+- **“Geometrically governed”:** the Worldline's curvature proxy “is not generally coordinate-invariant geometric curvature” (line 307). Recorded as Jordan's phrase; no geometric law is added.
+- **Independent formulation:** Jordan states that he “truly had never heard of their work prior to my formulation of the delta self,” referring to computational mechanics (Crutchfield and Shalizi). Recorded as his statement. See [COMPARISON](PROPOSALS/2026-12-31-delta-self-compmech-t60u/COMPARISON.md).
+- **Relation to existing fields:** “Particularly because I am extending their knowledge set.” Recorded as his view.
+
+---
+
 ## E. What this file does not do
 
 - It does not amend Registry v0.3.1 / v0.3.2 or rewrite official papers.

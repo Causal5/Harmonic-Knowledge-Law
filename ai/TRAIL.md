@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-31 — Δ-Self one-line definition and independent formulation recorded (t61u)
+- **Agent:** record (direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t61u words verbatim: “I find it wonderful when preexisting fields are close. I believe this helps me out. Particularly because I am extending their knowledge set. And I truly had never heard of their work prior to my formulation of the delta self. Which is to put it simply. A thermodynamically constrained and geometrically governed answer to what is self. Ultimately it is a delta coordinate in a causal structure”. Added GLOSSARY §F14 with links to the Worldline formalization. Noted his statement of independent formulation in the computational-mechanics comparison. Located where the Release texts state the thermodynamic constraint.
+- **Why:** Jordan asked for this to be recorded.
+- **Links:** `ai/GLOSSARY.md` §F14, `ai/PROPOSALS/2026-12-31-delta-self-compmech-t60u/COMPARISON.md`.
+- **What this means:** TL;DR: Jordan describes Δ-Self as a thermodynamically constrained, geometrically governed answer to what the self is, and says he developed it before hearing of computational mechanics. The thermodynamic constraint is stated in the earlier concept essay; the current formalization mentions thermodynamic costs but gives no equation for it.
+
+---
+
 ## 2026-12-31 — Δ-Self compared with computational mechanics (t60u)
 - **Agent:** comparison (direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t60u request verbatim: “An existing mathematical field remarkably close to this There is an established discipline called computational mechanics, particularly the work of James Crutchfield and Cosma Shalizi. Examine this against my work on delta self, please”. Compared the current Δ-Self texts on `main` with computational mechanics. Ruling: **supported-with-limit**. The history-to-future idea is close; $\|\Delta\mathrm{Self}\|$ is a baseline-deviation measure, not statistical complexity. No base-theory arm proposed.
