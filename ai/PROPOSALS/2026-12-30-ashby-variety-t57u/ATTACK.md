@@ -3,7 +3,7 @@
 **TL;DR.** Jordan settled the meaning of “variety”: it is Ashby's cybernetic term. In Ashby, a regulator needs enough different responses so that the outcomes that matter stay within limits. Saying only that corrective alteration “increases … variety” does not say whose variety. An agent proposes wording for Jordan to confirm, left at `wait`. FMNR can be compared with the Great Green Wall's top-down planting, but only if the mapping to local conditions is recorded before outcomes are seen.
 
 
-**Update (t58u, 30 December 2026).** Biodiversity is local, so any mapping to Ashby variety is per local unit; the micro-to-macro translation is `needs-definition`. The circumstances requiring correction dictate the response, so the response can be classified before outcomes. Which structure must be preserved remains open. ARM-14 stays `wait`.
+**Update (t58u, 30 December 2026).** Biodiversity is local, so any mapping to Ashby variety is per local unit; the micro-to-macro translation is `needs-definition`. The circumstances requiring correction dictate the response, so the response can be classified before outcomes. Which structure must be preserved is **ANSWERED (t59u)**: the relationship between the problem and the local circumstances determines the response. ARM-14 stays `wait`.
 
 **Parent documents:** [GLOSSARY §F5, §F9, §F11](../../GLOSSARY.md); [t49u ATTACK](../2026-12-12-pae-oie-criterion-t49u/ATTACK.md); ARM-14 in [THEORY_MAB](../../THEORY_MAB.md).
 
@@ -66,7 +66,7 @@ Correction beside the original: “lense” [lens]. Recorded in [GLOSSARY §F12]
 
 - **Remaining testable condition:** the classification of circumstances and the dictated response must be recorded before outcomes are known.
 - **Literal-reading QC:** a mathematical homomorphism must preserve structure, that is, the relations or operations among the elements, and not only assign one element to another. A mapping from circumstances to responses is therefore not yet shown to be a homomorphism.
-- **Open question, not answered here:** which structure of the circumstances (which relations or operations) must be preserved in the response?
+- **Question:** which structure of the circumstances (which relations or operations) must be preserved in the response? — **ANSWERED (t59u):** the relationship between the problem and the local circumstances determines the response. Jordan identifies the problem, consults the local land record (transhumance, plant types, recovery methods), and applies prior methods adapted to local ecology and conditions. It is “a precedent of assessment of local circumstances. Possible paths and what works and how it works.” Jordan's full words are recorded verbatim in [GLOSSARY §F13](../../GLOSSARY.md#f13-relationship-determines-the-response-assessment-of-local-circumstances-t59u). No further semantic sub-questions are raised on this point.
 
 ## 4. What holds only by definition
 
@@ -74,11 +74,11 @@ Correction beside the original: “lense” [lens]. Recorded in [GLOSSARY §F12]
 |---|---|
 | “Variety” means Ashby's cybernetic variety. | **Analytic**: a choice of terminology. Not an empirical claim. |
 | Homomorphic = a structure-preserving map (t45u). | **Analytic**: Jordan's definition. |
-| FMNR as “the appropriate response for the appropriate circumstance.” | An exemplar. If “appropriate” is later judged by whether FMNR succeeded, the statement becomes **true by definition** or circular. If “appropriate” is the t45u structure-preserving relation, checked in advance, it can be tested. **Update (t58u):** answered in part; circumstances dictate the response. Testable if the classification of circumstances and the dictated response are recorded before outcomes are known. Preserved structure still open. |
+| FMNR as “the appropriate response for the appropriate circumstance.” | An exemplar. If “appropriate” is later judged by whether FMNR succeeded, the statement becomes **true by definition** or circular. If “appropriate” is the t45u structure-preserving relation, checked in advance, it can be tested. **Update (t58u):** answered in part; circumstances dictate the response. Testable if the classification of circumstances and the dictated response are recorded before outcomes are known. Preserved structure **ANSWERED (t59u)**. |
 | Proposed wording on response variety. | Separates two quantities. Its consistency with Ashby follows from how the quantities are named; whether a given intervention increases response variety and keeps essential variables within limits is empirical. |
 | FMNR gives better results than top-down planting. | **Empirical.** Existing ruling: supported-with-limit (t50u). Unchanged here. |
 
-## 5. Open questions after t57u and t58u (30 December 2026)
+## 5. Open questions after t57u, t58u and t59u (30 December 2026)
 
 | Question | Status |
 |---|---|
@@ -87,7 +87,7 @@ Correction beside the original: “lense” [lens]. Recorded in [GLOSSARY §F12]
 | **New in t57u:** Does increasing variety in corrective alteration mean increasing the variety of local regulatory responses, or the variety of essential/outcome variables? Does Jordan confirm the proposed wording? | **Open**; not confirmed in t58u. `wait`. |
 | If biodiversity is used as a proxy for Ashby's variety, what is the mapping? | **Answered in part (t58u):** biodiversity is locally dependent, so the mapping is per local unit. The mapping within a local unit is still open if biodiversity is used as that proxy. |
 | **New (t58u):** What is the micro-to-macro translation from local units to a macro view? | **Open — `needs-definition`.** Related to the earlier composition-conditions question. |
-| **New (t58u):** Which structure of the circumstances (which relations or operations) must be preserved in the response for the map to be a mathematical homomorphism? | **Open.** Not answered by an agent. |
+| **New (t58u):** Which structure of the circumstances (which relations or operations) must be preserved in the response for the map to be a mathematical homomorphism? | **ANSWERED (t59u):** the relationship between the problem and the local circumstances determines the response. |
 | Which baseline ranks first, and how far back should records reach? | Still open. |
 | Must the objective be fixed before outcomes are seen? | Still open. |
 | Measure of “monotonically freezing”; which store is “the buffer” in the Sahel; axiom-as-analytic; “continuity”; composition conditions; the Lyapunov-basin link. | Still open. |

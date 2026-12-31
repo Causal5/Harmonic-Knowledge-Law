@@ -50,7 +50,7 @@ New question (t57u, 30 December 2026):
 New questions (t58u, 30 December 2026):
 
 8. What is the micro-to-macro translation from local units to a macro view? `needs-definition`. Biodiversity is locally dependent, so any mapping to Ashby variety is per local unit; that per-unit mapping remains open only if biodiversity is used as a proxy.
-9. Which structure of the circumstances (which relations or operations) must be preserved in the response for the map to be a mathematical homomorphism?
+9. Which structure of the circumstances (which relations or operations) must be preserved in the response for the map to be a mathematical homomorphism? — **ANSWERED (t59u):** the relationship between the problem and the local circumstances determines the response.
 
 ## Correction and addendum (t51u, 12 December 2026)
 
