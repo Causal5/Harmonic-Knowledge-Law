@@ -13,6 +13,16 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-30 — Relationship determines the response; common-sense inference rule (t59u)
+- **Agent:** record (direct commits to `ai/evolution`)
+- **What:** Recorded Jordan's t59u words verbatim: “This is what I am saying. The relationship determines the response. Is the problem desertification? What's the answer? Releasing wolves? No. Did we have a land record of transhumence and plant types and methods of allowing land to recover? Do we need a method by which to recover from spreading desertification? Then we will apply what was been used before and adapt it based on local ecology and conditions. This should be a common sense inference that doesn't require such a degree of semantic clarification. It is a precedent of assessment of local circumstances. Possible paths and what works and how it works. This is what cognition is for, among other things.” [“what was been used” [what has been used]; “transhumence” [transhumance].] Marked the question of which structure the homomorphic response must preserve **ANSWERED (t59u)** in the open-questions lists, the audit and the adversarial note. ARM-14 remains `wait`.
+- **Process rule (t59u):** agents make common-sense inferences from Jordan's definitions and ask only when a reading would change his meaning. This refines the t58u rule. Jordan: “This should be a common sense inference that doesn't require such a degree of semantic clarification.”
+- **Why:** Jordan answered the open question and said it needs no further semantic clarification.
+- **Links:** `ai/GLOSSARY.md` §F13, `ai/PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/THEORY_MAB.md` (ARM-14), `ai/LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md`. Record commit: [f1b054b](https://github.com/Causal5/Harmonic-Knowledge-Law/commit/f1b054b0883f3a5481dd84d64ffb98379a921f8b).
+- **What this means:** TL;DR: The problem and the local situation decide the response: look at what was done locally before and adapt it to current local conditions. Agents now use ordinary good sense to apply Jordan's definitions and ask him only if another reading would change what he means.
+
+---
+
 ## 2026-12-30 — Local biodiversity and mathematical homomorphic; inference process rule (t58u)
 - **Agent:** record and challenge (direct commits to `ai/evolution`)
 - **What:** Recorded Jordan's t58u words verbatim: “Biodiversity is a locally dependent term. I don't view things via the macro lense in the work. Which can be done with a micro to macro translation.” [“lense” = lens.] “You are not applying inference for a specific reason, assumption is that because you want the work answered as intended before you go free wheeling.” “Homomorphic as meant in math. Here means the circumstances requiring correction dictate the response applied.” Updated the adversarial note, audit and open questions. Marked the micro-to-macro translation `needs-definition` and added the open question of which structure of the circumstances must be preserved in the response. ARM-14 remains `wait`; its response-variety wording is still unconfirmed.
