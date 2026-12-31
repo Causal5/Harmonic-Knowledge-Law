@@ -13,6 +13,16 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-30 — Local biodiversity and mathematical homomorphic; inference process rule (t58u)
+- **Agent:** record and challenge (direct commits to `ai/evolution`)
+- **What:** Recorded Jordan's t58u words verbatim: “Biodiversity is a locally dependent term. I don't view things via the macro lense in the work. Which can be done with a micro to macro translation.” [“lense” = lens.] “You are not applying inference for a specific reason, assumption is that because you want the work answered as intended before you go free wheeling.” “Homomorphic as meant in math. Here means the circumstances requiring correction dictate the response applied.” Updated the adversarial note, audit and open questions. Marked the micro-to-macro translation `needs-definition` and added the open question of which structure of the circumstances must be preserved in the response. ARM-14 remains `wait`; its response-variety wording is still unconfirmed.
+- **Process rule (t58u):** Jordan's words: “You are not applying inference for a specific reason, assumption is that because you want the work answered as intended before you go free wheeling.” Confirmed by Jordan as the intended practice (as relayed): agents do not apply inference beyond Jordan's recorded answers until the work is answered as he intends; they extend it only after that.
+- **Why:** Jordan answered in part the t57u cautions about biodiversity and about judging appropriateness after success.
+- **Links:** `ai/GLOSSARY.md` §F12, `ai/PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md`, `ai/FOUNDATIONS_AUDIT.md`, `ai/THEORY_MAB.md` (ARM-14), `ai/LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md`. Record commit: [3c0ea6a](https://github.com/Causal5/Harmonic-Knowledge-Law/commit/3c0ea6a161f68f879afc9320296c1f1152fff375).
+- **What this means:** TL;DR: For Jordan, biodiversity is judged locally, and the local circumstances determine which corrective response is used, so a response can be checked before anyone knows the result. Still unspecified are how local results add up to a larger view and which relationships among circumstances the response must preserve.
+
+---
+
 ## 2026-12-30 — Variety recorded as Ashby's term; FMNR as the homomorphic exemplar; adversarial note (t57u)
 - **Agent:** record and challenge (direct commits to `ai/evolution`)
 - **What:** Recorded Jordan's t57u words verbatim: “Since I use variety of cybernetics via Ashbys requisite variety use that terminology.” [“Ashbys” = Ashby's.] “Homomorphic is best exampled in FMNR. It's the appropriate response for the appropriate circumstance” Added checked references to Ashby 1956, chapters 7 and 11, and Conant and Ashby 1970. Filed an adversarial note on response versus outcome variety, biodiversity as a proxy, and testing FMNR as the homomorphic exemplar. Proposed wording, left at `wait`: “Corrective alteration increases the variety of local regulatory responses (buffers, adaptive options), which keeps the essential variables within limits.” Updated the open questions.

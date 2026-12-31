@@ -45,7 +45,12 @@
 
 New question (t57u, 30 December 2026):
 
-7. Does increasing variety in corrective alteration mean increasing the variety of local regulatory responses (buffers, adaptive options), or the variety of essential/outcome variables? Does Jordan confirm the proposed wording in the [t57u ATTACK](../../PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md)? (`wait`)
+7. Does increasing variety in corrective alteration mean increasing the variety of local regulatory responses (buffers, adaptive options), or the variety of essential/outcome variables? Does Jordan confirm the proposed wording in the [t57u ATTACK](../../PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md)? (`wait`) Not confirmed in t58u; still `wait`.
+
+New questions (t58u, 30 December 2026):
+
+8. What is the micro-to-macro translation from local units to a macro view? `needs-definition`. Biodiversity is locally dependent, so any mapping to Ashby variety is per local unit; that per-unit mapping remains open only if biodiversity is used as a proxy.
+9. Which structure of the circumstances (which relations or operations) must be preserved in the response for the map to be a mathematical homomorphism?
 
 ## Correction and addendum (t51u, 12 December 2026)
 

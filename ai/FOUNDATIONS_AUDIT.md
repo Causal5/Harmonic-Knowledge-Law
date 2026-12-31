@@ -265,3 +265,20 @@
 - **Proposed wording (agent, not Jordan), `wait`:** “Corrective alteration increases the variety of local regulatory responses (buffers, adaptive options), which keeps the essential variables within limits.” ARM-14 stays `wait`.
 - **Open questions:** what “variety” means is **answered** (Ashby). “Homomorphic level of need” is **partly open**: it has an exemplar but no threshold. New question: response variety versus outcome variety. Full list: [ATTACK §5](PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md).
 - **F-13:** unchanged, **indeterminate — data gap**.
+
+## Update 30 December 2026 — local biodiversity and mathematical homomorphic (Jordan's t58u)
+
+**TL;DR.** Jordan says biodiversity is locally dependent and that homomorphic, in the mathematical sense, here means the circumstances requiring correction dictate the response. Two t57u cautions are answered in part. The micro-to-macro translation and the structure to be preserved remain open.
+
+- **Jordan (t58u, 30 December 2026):** recorded verbatim in [GLOSSARY §F12](GLOSSARY.md).
+
+| Claim | Finding | Ruling | Link |
+|---|---|---|---|
+| Biodiversity as a proxy for variety. | **t57u caution answered in part.** Biodiversity is local; any Ashby-variety mapping is done per local unit. The per-unit mapping is not given. | **answered in part**; mapping still needed per local unit if used | [ATTACK §2](PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md) |
+| Micro-to-macro translation. | Named by Jordan, not specified. No translation supplied by an agent. Related to earlier composition conditions. | **`needs-definition`** | [ATTACK §2](PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md) |
+| Homomorphic: the circumstances requiring correction dictate the response applied. | **Circularity answered in part.** Circumstances → response can be classified before outcomes. The classification of circumstances and the dictated response must be recorded before outcomes are known. As a definition it remains **analytic**; applying it to a recorded case can be tested. | **answered in part**; **definition gap** remains | [ATTACK §3](PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md) |
+| Literal-reading QC on mathematical homomorphism. | A homomorphism preserves relations or operations, not just a mapping. Open: which structure of the circumstances must be preserved in the response? | **open question**; not answered here | [ATTACK §3](PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md) |
+
+- **ARM-14:** the proposed response-variety wording is still unconfirmed by Jordan; **`wait`**.
+- **Process:** Jordan confirmed that agents should not infer beyond his answers until the work is answered as he intends. Logged in [TRAIL](TRAIL.md).
+- **F-13:** unchanged, **indeterminate — data gap**.

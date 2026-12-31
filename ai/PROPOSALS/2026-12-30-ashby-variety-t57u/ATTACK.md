@@ -2,6 +2,9 @@
 
 **TL;DR.** Jordan settled the meaning of “variety”: it is Ashby's cybernetic term. In Ashby, a regulator needs enough different responses so that the outcomes that matter stay within limits. Saying only that corrective alteration “increases … variety” does not say whose variety. An agent proposes wording for Jordan to confirm, left at `wait`. FMNR can be compared with the Great Green Wall's top-down planting, but only if the mapping to local conditions is recorded before outcomes are seen.
 
+
+**Update (t58u, 30 December 2026).** Biodiversity is local, so any mapping to Ashby variety is per local unit; the micro-to-macro translation is `needs-definition`. The circumstances requiring correction dictate the response, so the response can be classified before outcomes. Which structure must be preserved remains open. ARM-14 stays `wait`.
+
 **Parent documents:** [GLOSSARY §F5, §F9, §F11](../../GLOSSARY.md); [t49u ATTACK](../2026-12-12-pae-oie-criterion-t49u/ATTACK.md); ARM-14 in [THEORY_MAB](../../THEORY_MAB.md).
 
 **Scope:** Jordan's t57u terminology. **Status:** `proposed`; proposed wording at **`wait`**. Not adopted. Not a Registry amendment. Layer 0, `main` and `Release/` not edited.
@@ -13,6 +16,16 @@
 > Homomorphic is best exampled in FMNR. It's the appropriate response for the appropriate circumstance
 
 Correction beside the original: “Ashbys” [Ashby's].
+
+## Jordan's words (t58u, 30 December 2026, America/New_York), verbatim
+
+> Biodiversity is a locally dependent term. I don't view things via the macro lense in the work. Which can be done with a micro to macro translation.
+>
+> You are not applying inference for a specific reason, assumption is that because you want the work answered as intended before you go free wheeling.
+>
+> Homomorphic as meant in math. Here means the circumstances requiring correction dictate the response applied.
+
+Correction beside the original: “lense” [lens]. Recorded in [GLOSSARY §F12](../../GLOSSARY.md#f12-local-biodiversity-mathematical-homomorphic-and-inference-process-t58u).
 
 ## 1. Which variety does corrective alteration increase?
 
@@ -34,6 +47,10 @@ Correction beside the original: “Ashbys” [Ashby's].
 - Therefore, if biodiversity is used as a proxy for Ashby variety, an explicit mapping is needed: which species or functions, counted how, at what scale, and how they relate to disturbances and responses. This is also consistent with the t38u warning about proxies (§F2) and with `Release/Examples/sahel_worked_example.md` line 39 on `main`: “any variety measure needs separate local notation and an explicit discrimination scheme.”
 - No mapping is supplied here.
 
+**Update (t58u).** The biodiversity-proxy caution is **answered in part**. Jordan: “Biodiversity is a locally dependent term. I don't view things via the macro lense in the work. Which can be done with a micro to macro translation.” [“lense” = lens.] Biodiversity is local, so any mapping between biodiversity and Ashby variety is done per local unit. t58u does not give that per-unit mapping itself.
+
+- **Micro-to-macro translation:** `needs-definition`. Jordan does not specify how local results translate to a macro view. None is supplied here. This relates to the earlier open question on composition conditions (“micro comprises macro,” t45u).
+
 ## 3. Can FMNR as the homomorphic exemplar be tested?
 
 - **Exemplar:** Jordan (t57u) says homomorphic is best exampled in FMNR: “It's the appropriate response for the appropriate circumstance.” His t45u definition remains a structure-preserving map (§F5).
@@ -45,24 +62,32 @@ Correction beside the original: “Ashbys” [Ashby's].
   - Archetypes do not test edge cases: an FMNR intervention applied uniformly without regard to local conditions, or a site with no living root stock, would need a classification fixed in advance. If every FMNR case is labeled homomorphic because FMNR is the exemplar, the exemplar cannot fail a test.
 - **Ruling:** **testable in principle, indeterminate now — definition gap.** The contrast gives a recognizable candidate negative case. A test needs the local states, the responses, and the relations to be preserved, declared in advance.
 
+**Update (t58u).** The circularity concern that “appropriate” could be judged after success is **answered in part**. Jordan: “Homomorphic as meant in math. Here means the circumstances requiring correction dictate the response applied.” His definition makes the response a function of the circumstances (circumstances → response), which can be classified before outcomes are seen.
+
+- **Remaining testable condition:** the classification of circumstances and the dictated response must be recorded before outcomes are known.
+- **Literal-reading QC:** a mathematical homomorphism must preserve structure, that is, the relations or operations among the elements, and not only assign one element to another. A mapping from circumstances to responses is therefore not yet shown to be a homomorphism.
+- **Open question, not answered here:** which structure of the circumstances (which relations or operations) must be preserved in the response?
+
 ## 4. What holds only by definition
 
 | Item | Status |
 |---|---|
 | “Variety” means Ashby's cybernetic variety. | **Analytic**: a choice of terminology. Not an empirical claim. |
 | Homomorphic = a structure-preserving map (t45u). | **Analytic**: Jordan's definition. |
-| FMNR as “the appropriate response for the appropriate circumstance.” | An exemplar. If “appropriate” is later judged by whether FMNR succeeded, the statement becomes **true by definition** or circular. If “appropriate” is the t45u structure-preserving relation, checked in advance, it can be tested. |
+| FMNR as “the appropriate response for the appropriate circumstance.” | An exemplar. If “appropriate” is later judged by whether FMNR succeeded, the statement becomes **true by definition** or circular. If “appropriate” is the t45u structure-preserving relation, checked in advance, it can be tested. **Update (t58u):** answered in part; circumstances dictate the response. Testable if the classification of circumstances and the dictated response are recorded before outcomes are known. Preserved structure still open. |
 | Proposed wording on response variety. | Separates two quantities. Its consistency with Ashby follows from how the quantities are named; whether a given intervention increases response variety and keeps essential variables within limits is empirical. |
 | FMNR gives better results than top-down planting. | **Empirical.** Existing ruling: supported-with-limit (t50u). Unchanged here. |
 
-## 5. Open questions after t57u (30 December 2026)
+## 5. Open questions after t57u and t58u (30 December 2026)
 
 | Question | Status |
 |---|---|
 | What does “variety” mean? (t49u) | **Answered:** Ashby's cybernetic variety (t57u). |
 | What is the operational threshold for “homomorphic level of need”? (t48u) | **Partly open:** FMNR is now the exemplar of homomorphic, but there is still no threshold. |
-| **New:** Does increasing variety in corrective alteration mean increasing the variety of local regulatory responses, or the variety of essential/outcome variables? Does Jordan confirm the proposed wording? | **Open**, `wait`. |
-| If biodiversity is used as a proxy for Ashby's variety, what is the mapping? | **Open only if** biodiversity is used as that proxy. |
+| **New in t57u:** Does increasing variety in corrective alteration mean increasing the variety of local regulatory responses, or the variety of essential/outcome variables? Does Jordan confirm the proposed wording? | **Open**; not confirmed in t58u. `wait`. |
+| If biodiversity is used as a proxy for Ashby's variety, what is the mapping? | **Answered in part (t58u):** biodiversity is locally dependent, so the mapping is per local unit. The mapping within a local unit is still open if biodiversity is used as that proxy. |
+| **New (t58u):** What is the micro-to-macro translation from local units to a macro view? | **Open — `needs-definition`.** Related to the earlier composition-conditions question. |
+| **New (t58u):** Which structure of the circumstances (which relations or operations) must be preserved in the response for the map to be a mathematical homomorphism? | **Open.** Not answered by an agent. |
 | Which baseline ranks first, and how far back should records reach? | Still open. |
 | Must the objective be fixed before outcomes are seen? | Still open. |
 | Measure of “monotonically freezing”; which store is “the buffer” in the Sahel; axiom-as-analytic; “continuity”; composition conditions; the Lyapunov-basin link. | Still open. |
