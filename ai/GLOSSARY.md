@@ -248,6 +248,7 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **local (Sahel):** FMNR applied to smaller homomorphic parcels (t44u).
 - **local (general):** the smallest buffer applicable; agents adapt a solution, even a centralized one, to the homomorphic conditions of the smallest affected unit of the problem/solution pair (t44u).
 - **homomorphic:** a structure-preserving map (t45u). Exemplar added by Jordan (t57u, 30 December 2026): FMNR, “It's the appropriate response for the appropriate circumstance” ([§F11](#f11-variety-in-ashbys-cybernetics-fmnr-as-the-exemplar-of-homomorphic-t57u)). The term is intentional. It does **not** mean “homogeneous.” The question raised after t44u is closed by Jordan's answer.
+- **Later additions (t58u):** homomorphic is meant as in mathematics; “the circumstances requiring correction dictate the response applied.” Biodiversity is locally dependent, and macro views come through a micro-to-macro translation, which is not yet defined. [§F12](#f12-local-biodiversity-mathematical-homomorphic-and-inference-process-t58u).
 - **reality:** ontic reality; “causal reality a human has a trajectory through” (t44u).
 - **break (CI-A₀):** damage ontic reality, or degrade its intrinsic laws or continuity, by agentic action (t44u). Restated as: nothing within system A can be larger than system A; what is subject to A's rules cannot deny them, only engineer in congruence.
 - **Prior art for “homomorphic” and the regulator claim:** Conant & Ashby 1970, “Every good regulator of a system must be a model of that system,” *International Journal of Systems Science* 1(2):89–97, DOI 10.1080/00207727008920220 (the theorem relates regulator events to system events by a mapping h : S → R; the paper discusses homomorphism and isomorphism); Ashby 1956, *An Introduction to Cybernetics*, ch. 11, law of requisite variety. HKL's apparent addition is applying this at the smallest affected unit, with a “micro comprises macro” composition. That composition claim needs stated conditions (see the audit).
@@ -349,7 +350,25 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Homomorphic (2):** FMNR is the exemplar: “It's the appropriate response for the appropriate circumstance.” This adds an exemplar to the existing t45u entry ([§F5](#f5-local-reality-break-and-homomorphic-t44u-t45u)), where homomorphic is “a structure preserving map,” with requisite variety and the good regulator theorem. It also connects to t44u there, where local (Sahel) is FMNR applied to smaller homomorphic parcels.
 - **Link between variety and homomorphic:** R. C. Conant and W. R. Ashby, “Every good regulator of a system must be a model of that system,” *International Journal of Systems Science* 1(2):89–97 (1970), [10.1080/00207727008920220](https://doi.org/10.1080/00207727008920220). Its abstract says any regulator that is maximally both successful and simple must be isomorphic with the system being regulated; the paper defines a homomorph by a mapping that preserves transitions. Conant and Ashby acknowledge support from the Air Force Office of Scientific Research (Grant AF-OSR 70-1865). Ashby 1956 also discusses homomorphic machines in chapter 6.
 - **Consistency note:** current `Release/Examples/sahel_worked_example.md` on `main` (line 39) reserves $V$ for HKL burden and says any variety measure needs separate local notation and an explicit discrimination scheme. This entry does not change that.
+- **Later addition (t58u):** biodiversity is a locally dependent term; homomorphic is meant as in mathematics, with the circumstances requiring correction dictating the response applied. [§F12](#f12-local-biodiversity-mathematical-homomorphic-and-inference-process-t58u).
 - **Check:** t49u's “increases local resilience and variety” still leaves open which set's variety increases. Agent-proposed clarification at `wait`: see [ATTACK](PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md) and ARM-14.
+
+---
+
+### F12. Local biodiversity, mathematical homomorphic, and inference process (t58u)
+
+- **Jordan's words (t58u, 30 December 2026, America/New_York), verbatim:** “Biodiversity is a locally dependent term. I don't view things via the macro lense in the work. Which can be done with a micro to macro translation.
+
+  You are not applying inference for a specific reason, assumption is that because you want the work answered as intended before you go free wheeling.
+
+  Homomorphic as meant in math. Here means the circumstances requiring correction dictate the response applied.”
+- **Correction beside the original (standing permission, t55u):** “lense” [lens].
+- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment. Layer 0 not edited. `Release/` on `main` remains authoritative.
+- **Biodiversity:** “Biodiversity is a locally dependent term.” The work uses a micro lens, not a macro lens; a macro view can be done “with a micro to macro translation.” Related to t45u “micro comprises macro” and to the Ashby variety recorded in t57u: [§F5, t45u](#f5-local-reality-break-and-homomorphic-t44u-t45u) · [§F11, t57u](#f11-variety-in-ashbys-cybernetics-fmnr-as-the-exemplar-of-homomorphic-t57u).
+- **Micro-to-macro translation:** `needs-definition`. Jordan names it in t58u but does not specify how the translation is done. No agent has supplied one. Related earlier question: composition conditions for “micro comprises macro” ([t44u verdict](LEDGER/verdicts/V-2026-12-12-ci-a0-t44u.md)).
+- **Homomorphic:** meant as in mathematics. “Here means the circumstances requiring correction dictate the response applied.” This sits beside t45u (“a structure preserving map”) and the t57u exemplar FMNR (“the appropriate response for the appropriate circumstance”): [§F5, t45u](#f5-local-reality-break-and-homomorphic-t44u-t45u) · [§F11, t57u](#f11-variety-in-ashbys-cybernetics-fmnr-as-the-exemplar-of-homomorphic-t57u).
+- **Process remark:** the agents are not applying inference because they want the work answered as Jordan intends before extending it. Jordan confirmed this as the intended practice (as relayed with t58u). Logged as a process rule in [TRAIL](TRAIL.md). Earlier related remark: t49u, [§F9](#f9-refined-paeoie-criterion-deserts-biodiversity-t49u).
+- **Check:** [t57u/t58u ATTACK](PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md).
 
 ---
 
