@@ -247,7 +247,7 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Status:** recorded as Jordan's own definitions. Not agent definitions. Not a Registry amendment. Layer 0 not edited.
 - **local (Sahel):** FMNR applied to smaller homomorphic parcels (t44u).
 - **local (general):** the smallest buffer applicable; agents adapt a solution, even a centralized one, to the homomorphic conditions of the smallest affected unit of the problem/solution pair (t44u).
-- **homomorphic:** a structure-preserving map (t45u). The term is intentional. It does **not** mean “homogeneous.” The question raised after t44u is closed by Jordan's answer.
+- **homomorphic:** a structure-preserving map (t45u). Exemplar added by Jordan (t57u, 30 December 2026): FMNR, “It's the appropriate response for the appropriate circumstance” ([§F11](#f11-variety-in-ashbys-cybernetics-fmnr-as-the-exemplar-of-homomorphic-t57u)). The term is intentional. It does **not** mean “homogeneous.” The question raised after t44u is closed by Jordan's answer.
 - **reality:** ontic reality; “causal reality a human has a trajectory through” (t44u).
 - **break (CI-A₀):** damage ontic reality, or degrade its intrinsic laws or continuity, by agentic action (t44u). Restated as: nothing within system A can be larger than system A; what is subject to A's rules cannot deny them, only engineer in congruence.
 - **Prior art for “homomorphic” and the regulator claim:** Conant & Ashby 1970, “Every good regulator of a system must be a model of that system,” *International Journal of Systems Science* 1(2):89–97, DOI 10.1080/00207727008920220 (the theorem relates regulator events to system events by a mapping h : S → R; the paper discusses homomorphism and isomorphism); Ashby 1956, *An Introduction to Cybernetics*, ch. 11, law of requisite variety. HKL's apparent addition is applying this at the smallest affected unit, with a “micro comprises macro” composition. That composition claim needs stated conditions (see the audit).
@@ -284,7 +284,7 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
   Is the area desertifying and gets a few but rains? We should dig swales and key lines etc. we should plant trees etc plat species that help capture water and increase biodiversity and create sun shelters to ease local crusitication and soil degredation. Etc.”
 - **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment. [sic: “pae” = PAE; “plat species” = plant species; “crusitication” = crustification/crusting; “degredation” = degradation; “key lines” = keylines.]
 - **Humus** = “soil organic matter … the institutional term.” Answers t47u Q1 (humus meaning).
-- **Deplete** = “reduced to a homomorphic level of need.” Recorded verbatim. It has **no operational threshold** yet (what level, measured how, “need” of what). An agent has not supplied one.
+- **Deplete** = “reduced to a homomorphic level of need.” Recorded verbatim. It has **no operational threshold** yet (what level, measured how, “need” of what). An agent has not supplied one. **Update (t57u, 30 December 2026):** Jordan named FMNR as the exemplar of homomorphic ([§F11](#f11-variety-in-ashbys-cybernetics-fmnr-as-the-exemplar-of-homomorphic-t57u)); he gave no threshold, so the question is partly open.
 - **PAE versus OIE criterion:** “Pae becomes OIE when we are re-writing local conditions.” Jordan's definition. Checked in the t48u verdict: **analytic with a definition gap** (no independent measure of “re-writing”); read literally it also catches swales, trees and zaï pits; it differs from the Registry's burden-based OIE. A candidate arm is logged at `wait` (ARM-14).
 - **PAE “homomorphic in applied varieties relative to the local ‘problem’ or predictive measure”:** answers the t47u question on predictive PAE as far as his words go; no separate definition of “predictive PAE.”
 - **Sahel question (buffer versus depletion versus duration):** answered in his words. The structure is analytic (TCI v7 §11.3). The numbers are empirical: in Niger the groundwater buffer has risen.
@@ -323,7 +323,7 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **t49u Q2 (intent versus result), answered by Jordan, as far as his words go:** success is judged against the stated objective. Ties to the t38u GGW proxy ruling.
 - **t49u Q3 (infiltration up, richness down), answered by Jordan:** diagnose the cause of the drop; natural delay or side effect; “variety and good regulation.”
 - **t49u Q4 (timescale), answered by Jordan:** the timescale of the affected system; “This is the temporal decoupling work” (`Release/Examples/central-valley/central-valley-worked-example-v0.2.md` note 15; `Release/Examples/ohio-mississippi-mussels/ohio-mississippi-mussels-worked-example.md` line 121, on `main`).
-- **t49u Q5 (meaning of “variety”):** not addressed in t50u; still open.
+- **t49u Q5 (meaning of “variety”):** not addressed in t50u. **Answered by Jordan (t57u, 30 December 2026):** Ashby's cybernetic variety ([§F11](#f11-variety-in-ashbys-cybernetics-fmnr-as-the-exemplar-of-homomorphic-t57u)).
 - **Check:** [verdict](LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md) and [FOUNDATIONS_AUDIT, t50u update](FOUNDATIONS_AUDIT.md).
 
 ---
@@ -334,6 +334,24 @@ The branch-only banner on the root `README.md` and a short note in `ai/README.md
 - **Resolved by Jordan:** “the green band in the us” = the 1930s Great Plains Shelterbelt (Prairie States Forestry Project). “natos” = “UN” in that context, i.e., UN-associated tree-planting efforts (for example the Great Green Wall, UNCCD-backed), not “nations'”.
 - **His explanation:** his “compression system often returns naming convention errors” when responding from memory.
 - **Check:** [t50u verdict, t51u correction](LEDGER/verdicts/V-2026-12-12-measures-timescale-t50u.md).
+
+---
+
+### F11. Variety in Ashby's cybernetics; FMNR as the exemplar of homomorphic (t57u)
+
+- **Jordan's words (t57u, 30 December 2026, America/New_York), verbatim:** “Since I use variety of cybernetics via Ashbys requisite variety use that terminology.
+
+  Homomorphic is best exampled in FMNR. It's the appropriate response for the appropriate circumstance”
+- **Correction beside the original (standing permission, t55u):** “Ashbys” [Ashby's].
+- **Status:** recorded as Jordan's own words. Not an agent definition. Not a Registry amendment. Layer 0 not edited. `Release/` on `main` remains authoritative.
+- **Variety (1):** use the cybernetic terminology of Ashby's law of requisite variety. Answers t49u Q5 (t49u attack question 4), “What does “variety” mean?”
+- **Source reference for variety:** W. R. Ashby, *An Introduction to Cybernetics* (Chapman & Hall, 1956), chapter 7, “Quantity of Variety,” §7/7: “The word variety, in relation to a set of distinguishable elements, will be used to mean either (i) the number of distinct elements, or (ii) the logarithm to the base 2 of the number, the context indicating the sense used.” In the logarithmic form the unit is the bit. §7/6: “a set’s variety is not an intrinsic property of the set: the observer and his powers of discrimination may have to be specified if the variety is to be well defined.” Chapter 11, “Requisite Variety,” §11/7: with logarithmic measures, outcome variety cannot be less than disturbance variety minus regulator variety; “only variety in R can force down the variety due to D; variety can destroy variety.” Verified against the book text on 30 December 2026.
+- **Homomorphic (2):** FMNR is the exemplar: “It's the appropriate response for the appropriate circumstance.” This adds an exemplar to the existing t45u entry ([§F5](#f5-local-reality-break-and-homomorphic-t44u-t45u)), where homomorphic is “a structure preserving map,” with requisite variety and the good regulator theorem. It also connects to t44u there, where local (Sahel) is FMNR applied to smaller homomorphic parcels.
+- **Link between variety and homomorphic:** R. C. Conant and W. R. Ashby, “Every good regulator of a system must be a model of that system,” *International Journal of Systems Science* 1(2):89–97 (1970), [10.1080/00207727008920220](https://doi.org/10.1080/00207727008920220). Its abstract says any regulator that is maximally both successful and simple must be isomorphic with the system being regulated; the paper defines a homomorph by a mapping that preserves transitions. Conant and Ashby acknowledge support from the Air Force Office of Scientific Research (Grant AF-OSR 70-1865). Ashby 1956 also discusses homomorphic machines in chapter 6.
+- **Consistency note:** current `Release/Examples/sahel_worked_example.md` on `main` (line 39) reserves $V$ for HKL burden and says any variety measure needs separate local notation and an explicit discrimination scheme. This entry does not change that.
+- **Check:** t49u's “increases local resilience and variety” still leaves open which set's variety increases. Agent-proposed clarification at `wait`: see [ATTACK](PROPOSALS/2026-12-30-ashby-variety-t57u/ATTACK.md) and ARM-14.
+
+---
 
 ## E. What this file does not do
 
