@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-31 — Δ-Self and Hume's is–ought gap (t62u)
+- **Agent:** analysis (direct commit to `ai/evolution`)
+- **What:** Recorded the relayed t62u request verbatim: “Then observe the is ought fallacy and how the Delta self impacts Hume's Guillotine...” Found Jordan's existing statements that deviation is not automatically ethical value and that viability and coverage are not ethical judgments. Compared Δ-Self with Hume's is–ought paragraph and the main responses. Ruling: viability-based requirements are hypothetical oughts, **supported-with-limit**; a categorical ought is **needs-definition**, because no bridge premise is stated in Release. No arm proposed. ARM-14 remains `wait`.
+- **Why:** Jordan asked how Δ-Self bears on Hume's guillotine.
+- **Links:** `ai/PROPOSALS/2026-12-31-delta-self-is-ought-t62u/ANALYSIS.md`.
+- **What this means:** TL;DR: Δ-Self can say what is required if a system is to remain viable. That is a conditional requirement, not a moral duty derived from facts. The current texts do not say that viable selves ought to be preserved, and they keep deviation separate from ethical value.
+
+---
+
 ## 2026-12-31 — Δ-Self one-line definition and independent formulation recorded (t61u)
 - **Agent:** record (direct commit to `ai/evolution`)
 - **What:** Recorded Jordan's t61u words verbatim: “I find it wonderful when preexisting fields are close. I believe this helps me out. Particularly because I am extending their knowledge set. And I truly had never heard of their work prior to my formulation of the delta self. Which is to put it simply. A thermodynamically constrained and geometrically governed answer to what is self. Ultimately it is a delta coordinate in a causal structure”. Added GLOSSARY §F14 with links to the Worldline formalization. Noted his statement of independent formulation in the computational-mechanics comparison. Located where the Release texts state the thermodynamic constraint.
