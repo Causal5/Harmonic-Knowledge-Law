@@ -13,6 +13,15 @@ Every agent action on this branch must append an entry here, as required by
 
 ---
 
+## 2026-12-31 — Δ-Self compared with computational mechanics (t60u)
+- **Agent:** comparison (direct commit to `ai/evolution`)
+- **What:** Recorded Jordan's t60u request verbatim: “An existing mathematical field remarkably close to this There is an established discipline called computational mechanics, particularly the work of James Crutchfield and Cosma Shalizi. Examine this against my work on delta self, please”. Compared the current Δ-Self texts on `main` with computational mechanics. Ruling: **supported-with-limit**. The history-to-future idea is close; $\|\Delta\mathrm{Self}\|$ is a baseline-deviation measure, not statistical complexity. No base-theory arm proposed.
+- **Why:** Jordan asked for the comparison.
+- **Links:** `ai/PROPOSALS/2026-12-31-delta-self-compmech-t60u/COMPARISON.md`.
+- **What this means:** TL;DR: Computational mechanics and Δ-Self both treat history as mattering through what it changes about the future, so the fields are close in that sense. They differ in what they measure and in Δ-Self's account of agency, viability, and cost. Computational mechanics should be cited for the shared idea.
+
+---
+
 ## 2026-12-30 — Relationship determines the response; common-sense inference rule (t59u)
 - **Agent:** record (direct commits to `ai/evolution`)
 - **What:** Recorded Jordan's t59u words verbatim: “This is what I am saying. The relationship determines the response. Is the problem desertification? What's the answer? Releasing wolves? No. Did we have a land record of transhumence and plant types and methods of allowing land to recover? Do we need a method by which to recover from spreading desertification? Then we will apply what was been used before and adapt it based on local ecology and conditions. This should be a common sense inference that doesn't require such a degree of semantic clarification. It is a precedent of assessment of local circumstances. Possible paths and what works and how it works. This is what cognition is for, among other things.” [“what was been used” [what has been used]; “transhumence” [transhumance].] Marked the question of which structure the homomorphic response must preserve **ANSWERED (t59u)** in the open-questions lists, the audit and the adversarial note. ARM-14 remains `wait`.
